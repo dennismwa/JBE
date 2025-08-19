@@ -1,0 +1,4785 @@
+<style>
+    /* Break out of boxed/constrained layout */
+
+/* Target the specific element containing your content */
+.elementor-widget-html .elementor-widget-container,
+.elementor-html,
+.wp-block-html {
+    width: 100vw !important;
+    max-width: none !important;
+    margin-left: calc(50% - 50vw) !important;
+    margin-right: calc(50% - 50vw) !important;
+    left: 0 !important;
+    right: 0 !important;
+    position: relative !important;
+}
+
+/* Alternative - if content is in a specific page/post */
+.page-content > *,
+.entry-content > * {
+    width: 100vw !important;
+    margin-left: calc(50% - 50vw) !important;
+    margin-right: calc(50% - 50vw) !important;
+}
+
+/* Most aggressive approach - target the content wrapper */
+.site-main,
+.main-content,
+.content {
+    width: 100vw !important;
+    max-width: none !important;
+    margin-left: calc(50% - 50vw) !important;
+    margin-right: calc(50% - 50vw) !important;
+}
+
+</style>
+<!-- YouTube Video Section
+
+<div style="background: #f9f9f9; padding: 5% 5%; text-align: center;">
+  <div style="max-width: 1200px; margin: 0 auto;">
+    <h2 style="font-size: clamp(1.8rem, 4vw, 2.2rem); color: #222; margin-bottom: 40px; position: relative;">
+      <span style="display: inline-block; position: relative;">
+        Experience The Journey
+        <span style="position: absolute; bottom: -10px; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, #C2265D, #e8a413);"></span>
+      </span>
+    </h2>
+    
+    <div style="position: relative; width: 100%; max-width: 342px; margin: 0 auto; box-shadow: 0 10px 30px rgba(0,0,0,0.15); border-radius: 12px; overflow: hidden; aspect-ratio: 9/16;">
+      <iframe 
+        width="100%" 
+        height="100%" 
+        src="https://www.youtube.com/embed/MBV-cqCopaU" 
+        title="THE JOURNEY BACK TO EDEN" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        referrerpolicy="strict-origin-when-cross-origin" 
+        allowfullscreen
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;"
+      ></iframe>
+    </div>
+    
+    <p style="margin-top: 30px; font-size: clamp(1rem, 2vw, 1.1rem); color: #555; max-width: 600px; margin-left: auto; margin-right: auto;">
+      Watch this preview of the transformational experiences awaiting you in Kenya. See why travelers call this "the most authentic African cultural immersion."
+    </p>
+  </div>
+</div>-->
+<!-- Main Hero Section with Countdown -->
+<div style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://tverze.com/wp-content/uploads/2025/04/Nairobi-Town.jpg'); background-size: cover; background-position: center; min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; color: white; padding: 20px;">
+  <div style="max-width: 1200px; padding: 20px;">
+    <h1 style="font-size: clamp(2.5rem, 5vw, 3.5rem); margin-bottom: 20px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: #fff;">Journey Back to Eden Kenya</h1>
+    <h2 style="font-size: clamp(1.8rem, 3vw, 2.5rem); margin-bottom: 10px; color: #C2265D; font-weight: 600;">Reconnecting Roots, Building Futures</h2>
+    <h3 style="font-size: clamp(1.5rem, 2.5vw, 2rem); margin-bottom: 20px; color: #f7c35f; font-weight: 500;">Belong. Heal. Invest. Thrive.</h3>
+    
+    <!-- Event Details -->
+    <div style="background: rgba(194, 38, 93, 0.9); padding: 20px; border-radius: 12px; margin: 30px auto; max-width: 600px; backdrop-filter: blur(10px);">
+      <p style="font-size: clamp(1rem, 2vw, 1.2rem); margin-bottom: 10px; color: #fff; font-weight: 600;">December 28, 2025 - January 9, 2026</p>
+      <p style="font-size: clamp(0.9rem, 1.8vw, 1.1rem); margin-bottom: 0; color: #fff;">Holiday Inn, Two Rivers Mall, Nairobi, Kenya</p>
+    </div>
+
+    <!-- Countdown Timer -->
+    <div style="background: rgba(0,0,0,0.8); padding: 30px; border-radius: 15px; margin: 30px auto; max-width: 700px; backdrop-filter: blur(10px); border: 2px solid #C2265D;">
+      <h3 style="color: #C2265D; font-size: clamp(1.2rem, 2vw, 1.5rem); margin-bottom: 20px; font-weight: 600;">Event Starts In:</h3>
+      <div id="countdown" style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+        <div style="text-align: center; min-width: 80px;">
+          <div id="days" style="font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; color: #fff; line-height: 1;">00</div>
+          <div style="font-size: clamp(0.8rem, 1.5vw, 1rem); color: #C2265D; text-transform: uppercase; font-weight: 600;">Days</div>
+        </div>
+        <div style="text-align: center; min-width: 80px;">
+          <div id="hours" style="font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; color: #fff; line-height: 1;">00</div>
+          <div style="font-size: clamp(0.8rem, 1.5vw, 1rem); color: #C2265D; text-transform: uppercase; font-weight: 600;">Hours</div>
+        </div>
+        <div style="text-align: center; min-width: 80px;">
+          <div id="minutes" style="font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; color: #fff; line-height: 1;">00</div>
+          <div style="font-size: clamp(0.8rem, 1.5vw, 1rem); color: #C2265D; text-transform: uppercase; font-weight: 600;">Minutes</div>
+        </div>
+        <div style="text-align: center; min-width: 80px;">
+          <div id="seconds" style="font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; color: #fff; line-height: 1;">00</div>
+          <div style="font-size: clamp(0.8rem, 1.5vw, 1rem); color: #C2265D; text-transform: uppercase; font-weight: 600;">Seconds</div>
+        </div>
+      </div>
+    </div>
+
+    <p style="font-size: clamp(1rem, 2vw, 1.2rem); margin-bottom: 30px; max-width: 800px; margin-left: auto; margin-right: auto; line-height: 1.6;">Step into Kenya, your second home—the heart of Africa, calling you back to your roots. Journey Back to Eden is more than travel; it's about reclaiming heritage, finding safety and community, and unlocking new opportunities.</p>
+    
+    <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+      <a href="#opportunities" style="background: #C2265D; color: #fff; padding: 12px 25px; border-radius: 50px; font-weight: 600; text-decoration: none; font-size: clamp(0.9rem, 2vw, 1.1rem);">Explore Opportunities</a>
+      <a href="#registration" style="background: transparent; color: #fff; padding: 12px 25px; border-radius: 50px; font-weight: 600; text-decoration: none; border: 2px solid #C2265D; font-size: clamp(0.9rem, 2vw, 1.1rem);">Register Now</a>
+    </div>
+  </div>
+</div>
+
+<!-- Countdown Script -->
+<script>
+function updateCountdown() {
+  // Target date: December 28, 2025, 12:10 PM (Kenya time)
+  const targetDate = new Date('2025-12-28T12:10:00+03:00').getTime();
+  const now = new Date().getTime();
+  const difference = targetDate - now;
+
+  if (difference > 0) {
+    const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+
+    document.getElementById('days').textContent = days.toString().padStart(2, '0');
+    document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+    document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+    document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+  } else {
+    document.getElementById('days').textContent = '00';
+    document.getElementById('hours').textContent = '00';
+    document.getElementById('minutes').textContent = '00';
+    document.getElementById('seconds').textContent = '00';
+  }
+}
+
+// Update countdown every second
+setInterval(updateCountdown, 1000);
+updateCountdown(); // Initial call
+</script>
+
+<!-- Main Hero Section 
+<div style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://tverze.com/wp-content/uploads/2025/04/Nairobi-Town.jpg'); background-size: cover; background-position: center; min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; color: white; padding: 20px;">
+  <div style="max-width: 1200px; padding: 20px;">
+    <h1 style="font-size: clamp(2.5rem, 5vw, 3.5rem); margin-bottom: 20px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: #fff;">Journey Back to Eden Initiative 2025 - 2028</h1>
+    <p style="font-size: clamp(1rem, 2vw, 1.5rem); margin-bottom: 30px; max-width: 800px; margin-left: auto; margin-right: auto;">Bridging the gap between Africa and its diaspora <br><br<--A 7-Day & 12-Day Luxury Cultural, Business & Wildlife Adventure in Kenya</--A></p>
+    <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+      <a href="#itinerary" style="background: #C2265D; color: #fff; padding: 12px 25px; border-radius: 50px; font-weight: 600; text-decoration: none; font-size: clamp(0.9rem, 2vw, 1.1rem);">Explore Itinerary</a>
+      <a href="#pricing" style="background: transparent; color: #fff; padding: 12px 25px; border-radius: 50px; font-weight: 600; text-decoration: none; border: 2px solid #C2265D; font-size: clamp(0.9rem, 2vw, 1.1rem);">View Pricing</a>
+    </div>
+  </div>
+</div>-->
+
+<!-- Introduction Section -->
+<div style="max-width: 1200px; margin: 5% auto; padding: 0 5%;">
+  <h2 style="text-align: center; font-size: clamp(1.8rem, 4vw, 2.5rem); margin-bottom: 40px; color: #C2265D; position: relative;">
+    <span style="display: inline-block; position: relative;">
+      Your Transformational Relationship Building Experience
+      <span style="position: absolute; bottom: -10px; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, #fff, #C2265D);"></span>
+    </span>
+  </h2>
+  
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+    <div style="background: #f9f9f9; padding: 25px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+      <h3 style="color: #C2265D; font-size: 1.3rem; margin-top: 0;">Cultural Immersion</h3>
+      <p style="line-height: 1.6; color: #555; font-size: 1rem;">Experience authentic Nubian naming ceremonies, Swahili coastal traditions, and vibrant cultural exchanges that connect you with Kenya's living heritage.</p>
+    </div>
+    
+    <div style="background: #f9f9f9; padding: 25px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+      <h3 style="color: #C2265D; font-size: 1.3rem; margin-top: 0;">Business Networking</h3>
+      <p style="line-height: 1.6; color: #555; font-size: 1rem;">Connect with global entrepreneurs and explore African investment opportunities during our exclusive conference sessions.</p>
+    </div>
+    
+    <div style="background: #f9f9f9; padding: 25px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+      <h3 style="color: #C2265D; font-size: 1.3rem; margin-top: 0;">Relocation Opportunities 
+</h3>
+      <p style="line-height: 1.6; color: #555; font-size: 1rem;">We will explore the vibrant cities of Nairobi and Mombasa to explore opportunities of relocation through our exclusive real estate tours</p>
+    </div>
+  </div>
+</div>
+
+<!-- About the Initiative Section -->
+<div style="background: #f9f9f9; padding: clamp(50px, 8vw, 80px) 5%;" id="about">
+  <div style="max-width: 1200px; margin: 0 auto;">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 50px; align-items: center;">
+      <div>
+        <h2 style="font-size: clamp(1.8rem, 4vw, 2.5rem); color: #C2265D; margin-bottom: 20px; position: relative;">
+          <span style="display: inline-block; position: relative;">
+            Journey Back to Eden Initiative 2025-2028
+            <span style="position: absolute; bottom: -10px; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, #C2265D, #f7c35f);"></span>
+          </span>
+        </h2>
+        <p style="font-size: clamp(1rem, 2vw, 1.1rem); line-height: 1.7; color: #555; margin-bottom: 25px;">
+          For generations, Africa's children have been scattered across the world, building lives in the USA, UK, Canada, the Caribbean, and beyond. Yet, no matter how far we go, the heartbeat of home still calls us back.
+        </p>
+        <p style="font-size: clamp(1rem, 2vw, 1.1rem); line-height: 1.7; color: #555; margin-bottom: 25px;">
+          <strong>Kenya has prepared a place for you.</strong> The land is green, the opportunities abundant, and the doors wide open. The pastures here are not just green, they are greener where we water them together.
+        </p>
+        <div style="background: #C2265D; color: white; padding: 20px; border-radius: 8px; margin-bottom: 25px;">
+          <h3 style="margin-top: 0; font-size: 1.3rem; color: gold">Why Journey Back to Eden Matters</h3>
+          <p style="margin-bottom: 0; font-size: 1.1rem; line-height: 1.6;">
+            Organized by Traverze Culture, Journey Back to Eden 2025 is more than a travel experience; it is a movement of return, reconnection, and global partnership. This landmark summit will bring together 200+ delegates exploring partnership and investment opportunities in Kenya.
+          </p>
+        </div>
+      </div>
+      <div style="background: url('https://tverze.com/wp-content/uploads/2025/04/55.jpg') center/cover; border-radius: 10px; aspect-ratio: 1/1; min-height: 300px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);"></div>
+    </div>
+  </div>
+</div>
+<!-- Opportunities Section -->
+<section style="
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 5rem 1rem;
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+" id="opportunities">
+  <div style="
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  ">
+    <h2 style="
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #212529;
+      text-align: center;
+      margin-bottom: 1rem;
+      background: linear-gradient(90deg, #C2265D 0%, #962a77 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    ">Opportunities Await You in Kenya</h2>
+    
+    <div style="
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    ">
+      <!-- Card 1 -->
+      <div style="
+        background: linear-gradient(135deg, #2b5876 0%, #4e4376 100%);
+        color: white;
+        border-radius: 16px;
+        padding: 2.5rem;
+        box-shadow: 0 10px 30px rgba(43, 88, 118, 0.2);
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+      " onmouseover="this.style.transform='translateY(-8px)'" onmouseout="this.style.transform='translateY(0)'">
+        <div style="
+          position: absolute;
+          top: -50px;
+          right: -50px;
+          width: 100px;
+          height: 100px;
+          background: rgba(255,255,255,0.1);
+          border-radius: 50%;
+        "></div>
+        <div style="
+          width: 60px;
+          height: 60px;
+          background: rgba(255,255,255,0.2);
+          border-radius: 12px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-bottom: 1.5rem;
+          font-size: 1.5rem;
+        ">🌍</div>
+        <h3 style="
+          font-size: 1.5rem;
+          margin-bottom: 1rem;
+          color: white;
+          font-weight: 600;
+        ">Relocation & Resettlement</h3>
+        <p style="
+          font-size: 1rem;
+          line-height: 1.6;
+          margin: 0;
+          opacity: 0.9;
+        ">Clear pathways for Kenyans and Africans in the diaspora to return and rebuild their lives in Kenya.</p>
+      </div>
+      
+      <!-- Card 2 -->
+      <div style="
+        background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+        color: white;
+        border-radius: 16px;
+        padding: 2.5rem;
+        box-shadow: 0 10px 30px rgba(17, 153, 142, 0.2);
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+      " onmouseover="this.style.transform='translateY(-8px)'" onmouseout="this.style.transform='translateY(0)'">
+        <div style="
+          position: absolute;
+          top: -50px;
+          right: -50px;
+          width: 100px;
+          height: 100px;
+          background: rgba(255,255,255,0.1);
+          border-radius: 50%;
+        "></div>
+        <div style="
+          width: 60px;
+          height: 60px;
+          background: rgba(255,255,255,0.2);
+          border-radius: 12px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-bottom: 1.5rem;
+          font-size: 1.5rem;
+        ">🏠</div>
+        <h3 style="
+          font-size: 1.5rem;
+          margin-bottom: 1rem;
+          color: white;
+          font-weight: 600;
+        ">Real Estate & Investment</h3>
+        <p style="
+          font-size: 1rem;
+          line-height: 1.6;
+          margin: 0;
+          opacity: 0.9;
+        ">Secure and innovative opportunities in housing, land, and infrastructure development.</p>
+      </div>
+      
+      <!-- Card 3 -->
+      <div style="
+        background: linear-gradient(135deg, #8E2DE2 0%, #4A00E0 100%);
+        color: white;
+        border-radius: 16px;
+        padding: 2.5rem;
+        box-shadow: 0 10px 30px rgba(142, 45, 226, 0.2);
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+      " onmouseover="this.style.transform='translateY(-8px)'" onmouseout="this.style.transform='translateY(0)'">
+        <div style="
+          position: absolute;
+          top: -50px;
+          right: -50px;
+          width: 100px;
+          height: 100px;
+          background: rgba(255,255,255,0.1);
+          border-radius: 50%;
+        "></div>
+        <div style="
+          width: 60px;
+          height: 60px;
+          background: rgba(255,255,255,0.2);
+          border-radius: 12px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-bottom: 1.5rem;
+          font-size: 1.5rem;
+        ">💼</div>
+        <h3 style="
+          font-size: 1.5rem;
+          margin-bottom: 1rem;
+          color: white;
+          font-weight: 600;
+        ">Entrepreneurship & Trade</h3>
+        <p style="
+          font-size: 1rem;
+          line-height: 1.6;
+          margin: 0;
+          opacity: 0.9;
+        ">Unlock Africa's fast-growing markets and create cross-border business partnerships.</p>
+      </div>
+      
+      <!-- Card 4 -->
+      <div style="
+        background: linear-gradient(135deg, #00B4DB 0%, #0083B0 100%);
+        color: white;
+        border-radius: 16px;
+        padding: 2.5rem;
+        box-shadow: 0 10px 30px rgba(0, 180, 219, 0.2);
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+      " onmouseover="this.style.transform='translateY(-8px)'" onmouseout="this.style.transform='translateY(0)'">
+        <div style="
+          position: absolute;
+          top: -50px;
+          right: -50px;
+          width: 100px;
+          height: 100px;
+          background: rgba(255,255,255,0.1);
+          border-radius: 50%;
+        "></div>
+        <div style="
+          width: 60px;
+          height: 60px;
+          background: rgba(255,255,255,0.2);
+          border-radius: 12px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-bottom: 1.5rem;
+          font-size: 1.5rem;
+        ">❤️</div>
+        <h3 style="
+          font-size: 1.5rem;
+          margin-bottom: 1rem;
+          color: white;
+          font-weight: 600;
+        ">Healthcare & Medical Tourism</h3>
+        <p style="
+          font-size: 1rem;
+          line-height: 1.6;
+          margin: 0;
+          opacity: 0.9;
+        ">Access world-class treatment and wellness facilities right here in Kenya.</p>
+      </div>
+      
+      <!-- Card 5 -->
+      <div style="
+        background: linear-gradient(135deg, #56ab2f 0%, #a8e6cf 100%);
+        color: white;
+        border-radius: 16px;
+        padding: 2.5rem;
+        box-shadow: 0 10px 30px rgba(86, 171, 47, 0.2);
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+      " onmouseover="this.style.transform='translateY(-8px)'" onmouseout="this.style.transform='translateY(0)'">
+        <div style="
+          position: absolute;
+          top: -50px;
+          right: -50px;
+          width: 100px;
+          height: 100px;
+          background: rgba(255,255,255,0.1);
+          border-radius: 50%;
+        "></div>
+        <div style="
+          width: 60px;
+          height: 60px;
+          background: rgba(255,255,255,0.2);
+          border-radius: 12px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-bottom: 1.5rem;
+          font-size: 1.5rem;
+        ">🌱</div>
+        <h3 style="
+          font-size: 1.5rem;
+          margin-bottom: 1rem;
+          color: white;
+          font-weight: 600;
+        ">Agriculture & Sustainability</h3>
+        <p style="
+          font-size: 1rem;
+          line-height: 1.6;
+          margin: 0;
+          opacity: 0.9;
+        ">Engage in ventures that feed nations and strengthen Africa's economy.</p>
+      </div>
+      
+      <!-- Card 6 -->
+      <div style="
+        background: linear-gradient(135deg, #f46b45 0%, #eea849 100%);
+        color: white;
+        border-radius: 16px;
+        padding: 2.5rem;
+        box-shadow: 0 10px 30px rgba(244, 107, 69, 0.2);
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+      " onmouseover="this.style.transform='translateY(-8px)'" onmouseout="this.style.transform='translateY(0)'">
+        <div style="
+          position: absolute;
+          top: -50px;
+          right: -50px;
+          width: 100px;
+          height: 100px;
+          background: rgba(255,255,255,0.1);
+          border-radius: 50%;
+        "></div>
+        <div style="
+          width: 60px;
+          height: 60px;
+          background: rgba(255,255,255,0.2);
+          border-radius: 12px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-bottom: 1.5rem;
+          font-size: 1.5rem;
+        ">🤝</div>
+        <h3 style="
+          font-size: 1.5rem;
+          margin-bottom: 1rem;
+          color: white;
+          font-weight: 600;
+        ">Community & Legacy</h3>
+        <p style="
+          font-size: 1rem;
+          line-height: 1.6;
+          margin: 0;
+          opacity: 0.9;
+        ">Reconnect with your roots, create generational wealth, and strengthen Africa's voice globally.</p>
+      </div>
+      
+      <!-- Card 7 -->
+      <div style="
+        background: linear-gradient(135deg, #4776E6 0%, #8E54E9 100%);
+        color: white;
+        border-radius: 16px;
+        padding: 2.5rem;
+        box-shadow: 0 10px 30px rgba(71, 118, 230, 0.2);
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+      " onmouseover="this.style.transform='translateY(-8px)'" onmouseout="this.style.transform='translateY(0)'">
+        <div style="
+          position: absolute;
+          top: -50px;
+          right: -50px;
+          width: 100px;
+          height: 100px;
+          background: rgba(255,255,255,0.1);
+          border-radius: 50%;
+        "></div>
+        <div style="
+          width: 60px;
+          height: 60px;
+          background: rgba(255,255,255,0.2);
+          border-radius: 12px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-bottom: 1.5rem;
+          font-size: 1.5rem;
+        ">🌟</div>
+        <h3 style="
+          font-size: 1.5rem;
+          margin-bottom: 1rem;
+          color: white;
+          font-weight: 600;
+        ">Humanitarian Outreach</h3>
+        <p style="
+          font-size: 1rem;
+          line-height: 1.6;
+          margin: 0;
+          opacity: 0.9;
+        ">Support education and empowerment initiatives at St. Martin School that transform lives and uplift communities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Traverze Culture Mission Section -->
+<div style="background: white; padding: clamp(50px, 8vw, 80px) 5%;"id="about">
+  <div style="max-width: 1200px; margin: 0 auto; text-align: center;">
+    <h2 style="font-size: clamp(1.8rem, 4vw, 2.5rem); color: #222; margin-bottom: 15px;">About Traverze Culture</h2>
+    <p style="font-size: clamp(1rem, 2vw, 1.1rem); color: #777; max-width: 800px; margin: 0 auto 40px; line-height: 1.7;">
+      A premier travel concierge company specializing in Afrocentric regenerative travel and transformative experiences
+    </p>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; text-align: left;">
+      <div style="background: #f9f9f9; padding: 25px; border-radius: 10px; border-top: 4px solid #C2265D;">
+        <h3 style="color: #222; font-size: 1.2rem; margin-top: 0; margin-bottom: 15px;">Our Services</h3>
+        <ul style="color: #555; line-height: 1.8; margin: 0; padding-left: 20px; font-size: 1rem;">
+          <li>Personalized concierge travel</li>
+          <li>Afrocentric Regenerative Travel 
+</li>
+          <li>Relocation integrative services 
+</li>
+          <li>Medical Tourism</li>
+          <li>Humanitarian Efforts</li>
+          <li>Business Development/Consultation</li>
+          <li>Investment management</li></li>
+        </ul>
+      </div>
+      
+      <div style="background: #f9f9f9; padding: 25px; border-radius: 10px; border-top: 4px solid #f7c35f;">
+        <h3 style="color: #222; font-size: 1.2rem; margin-top: 0; margin-bottom: 15px;">Our Mission</h3>
+        <p style="color: #555; line-height: 1.7; margin: 0; font-size: 1rem;">
+          To educate, inspire, and broaden perspectives through authentic cultural immersion. We create bridges between Africa and its diaspora while fostering economic empowerment and heritage preservation.
+        </p>
+      </div>
+      
+      <div style="background: #f9f9f9; padding: 25px; border-radius: 10px; border-top: 4px solid #2a6496;">
+        <h3 style="color: #222; font-size: 1.2rem; margin-top: 0; margin-bottom: 15px;">Our Vision</h3>
+        <p style="color: #555; line-height: 1.7; margin: 0; font-size: 1rem;">
+          A world where cultural exchange drives mutual understanding and prosperity, connecting Africa with its global community through transformative travel experiences.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Objectives Section -->
+<div style="
+  background: linear-gradient(rgba(26, 26, 26, 0.85), rgba(26, 26, 26, 0.85)), 
+              url('https://tverze.com/wp-content/uploads/2025/04/abstract-cycles-blender-3d-blue-st.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: clamp(50px, 8vw, 80px) 5%;
+  color: white;
+"id="objectives">
+  <div style="max-width: 1200px; margin: 0 auto;">
+    <h2 style="text-align: center; font-size: clamp(1.8rem, 4vw, 2.5rem); margin-bottom: 50px; color: #C2265D;">Conference Objectives</h2>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+      <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 8px; border-left: 4px solid #C2265D;">
+        <h3 style="color: #C2265D; font-size: 1.2rem; margin-top: 0; margin-bottom: 15px; display: flex; align-items: center;">
+          <span style="background: #C2265D; color: white; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; margin-right: 15px;">1</span>
+          Fostering Economic Growth
+        </h3>
+        <p style="color: #eee; line-height: 1.7; margin: 0; font-size: 1rem;">
+          Providing valuable insights into legal property ownership and investment opportunities to contribute to economic development.
+        </p>
+      </div>
+      
+      <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 8px; border-left: 4px solid #7b2d85;">
+        <h3 style="color: #7b2d85; font-size: 1.2rem; margin-top: 0; margin-bottom: 15px; display: flex; align-items: center;">
+          <span style="background: #7b2d85; color: #fff; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; margin-right: 15px;">2</span>
+          New Year Celebration Afro Attire party
+        </h3>
+        <p style="color: #eee; line-height: 1.7; margin: 0; font-size: 1rem;">
+          Enjoy music, food, and drinks as we bring in the New Year in the Motherland of Kenya 🇰🇪
+
+        </p>
+      </div>
+      
+      <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 8px; border-left: 4px solid #1192b4;">
+        <h3 style="color: #1192b4; font-size: 1.2rem; margin-top: 0; margin-bottom: 15px; display: flex; align-items: center;">
+          <span style="background: #1192b4; color: white; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; margin-right: 15px;">3</span>
+          Knowledge Exchange
+        </h3>
+        <p style="color: #eee; line-height: 1.7; margin: 0; font-size: 1rem;">
+          Diverse speakers create a platform for knowledge sharing across cultural integration, heritage preservation, and economic empowerment.
+        </p>
+      </div>
+      
+      <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 8px; border-left: 4px solid #C2265D;">
+        <h3 style="color: #C2265D; font-size: 1.2rem; margin-top: 0; margin-bottom: 15px; display: flex; align-items: center;">
+          <span style="background: #C2265D; color: white; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; margin-right: 15px;">4</span>
+          Networking
+        </h3>
+        <p style="color: #eee; line-height: 1.7; margin: 0; font-size: 1rem;">
+          Connecting participants from diverse backgrounds to foster community and professional relationships.
+        </p>
+      </div>
+      
+      <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 8px; border-left: 4px solid #962a77;">
+        <h3 style="color: #962a77; font-size: 1.2rem; margin-top: 0; margin-bottom: 15px; display: flex; align-items: center;">
+          <span style="background: #962a77; color: #fff; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; margin-right: 15px;">5</span>
+          Cultural Appreciation
+        </h3>
+        <p style="color: #eee; line-height: 1.7; margin: 0; font-size: 1rem;">
+          Highlighting Kenya's cultural richness through culinary journeys and diverse programming.
+        </p>
+      </div>
+      
+      <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 8px; border-left: 4px solid #1192b4;">
+        <h3 style="color: #1192b4; font-size: 1.2rem; margin-top: 0; margin-bottom: 15px; display: flex; align-items: center;">
+          <span style="background: #1192b4; color: white; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; margin-right: 15px;">6</span>
+          Community Building
+        </h3>
+        <p style="color: #eee; line-height: 1.7; margin: 0; font-size: 1rem;">
+          Creating a dynamic platform that fosters shared growth and prosperity among all participants.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- Keynote Speaker Section -->
+<div style="background: #f9f9f9; padding: clamp(50px, 8vw, 80px) 5%;" id="speakers">
+  <div style="max-width: 1200px; margin: 0 auto; text-align: center;">
+    <h2 style="font-size: clamp(1.8rem, 4vw, 2.5rem); color: #222; margin-bottom: 15px; position: relative;">
+      <span style="display: inline-block; position: relative;">
+        Featured Keynote Speakers
+        <span style="position: absolute; bottom: -10px; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, #C2265D, #f7c35f);"></span>
+      </span>
+    </h2>
+    <p style="font-size: clamp(1rem, 2vw, 1.1rem); color: #777; max-width: 700px; margin: 0 auto 40px; line-height: 1.7;">
+      We are honored to welcome exceptional thought leaders as our keynote speakers for Journey Back to Eden 2025
+    </p>
+    
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 40px; align-items: stretch;">
+      <!-- Speaker 1 - PLO Lumumba -->
+      <div style="flex: 1; min-width: 300px; max-width: 500px; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.08);">
+        <!-- Speaker Image -->
+        <div style="background: url('https://tverze.com/wp-content/uploads/2025/04/PLO-Lumumba.jpg') center/cover; width: 100%; aspect-ratio: 1/1;"></div>
+        
+        <!-- Speaker Info -->
+        <div style="padding: 25px; text-align: left;">
+          <h3 style="color: #C2265D; font-size: clamp(1.3rem, 2.5vw, 1.6rem); margin-top: 0; margin-bottom: 10px;">Prof. PLO Lumumba</h3>
+          <p style="color: #222; font-size: 1rem; font-weight: 600; margin-top: 0; margin-bottom: 15px;">Keynote Speaker & JBE Ambassador</p>
+          
+          <div style="background: rgba(194,38,93,0.1); padding: 15px; border-radius: 8px; margin-bottom: 15px; border-left: 4px solid #C2265D;">
+            <p style="color: #555; line-height: 1.6; margin: 0; font-size: 0.95rem;">
+              Professor PLO Lumumba is a renowned Pan-Africanist, legal scholar, and passionate advocate for African renaissance. His powerful oratory and unwavering commitment to Africa's development make him the perfect voice to inspire this gathering.
+            </p>
+          </div>
+          
+          <ul style="color: #555; line-height: 1.7; margin: 0; padding-left: 18px; font-size: 0.95rem;">
+            <li style="margin-bottom: 6px;">Founder of the PLO Lumumba Foundation</li>
+            <li style="margin-bottom: 6px;">Former Director of Kenya School of Law</li>
+            <li style="margin-bottom: 6px;">Celebrated author and public speaker</li>
+            <li style="margin-bottom: 6px;">Champion of good governance and anti-corruption</li>
+          </ul>
+        </div>
+      </div>
+      
+      <!-- Speaker 2 - Dr. Umar -->
+      <div style="flex: 1; min-width: 300px; max-width: 500px; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.08);">
+        <!-- Speaker Image -->
+        <div style="background: url('https://tverze.com/wp-content/uploads/2025/06/Dr-Umar.jpg') center/cover; width: 100%; aspect-ratio: 1/1;"></div>
+        
+        <!-- Speaker Info -->
+        <div style="padding: 25px; text-align: left;">
+          <h3 style="color: #C2265D; font-size: clamp(1.3rem, 2.5vw, 1.6rem); margin-top: 0; margin-bottom: 10px;">Dr. Umar Johnson</h3>
+          <p style="color: #222; font-size: 1rem; font-weight: 600; margin-top: 0; margin-bottom: 15px;">Psychologist & Pan-African Activist</p>
+          
+          <div style="background: rgba(194,38,93,0.1); padding: 15px; border-radius: 8px; margin-bottom: 15px; border-left: 4px solid #C2265D;">
+            <p style="color: #555; line-height: 1.6; margin: 0; font-size: 0.95rem;">
+              Dr. Umar Johnson is a Pan-Africanist first, renowned activist and clinical psychologist known as the 'Prince of Pan-Africanism'. His powerful advocacy for Black empowerment and education makes him a transformative voice for African consciousness globally.
+            </p>
+          </div>
+          
+          <ul style="color: #555; line-height: 1.7; margin: 0; padding-left: 18px; font-size: 0.95rem;">
+            <li style="margin-.bottom: 6px;">Doctorate in Clinical Psychology</li>
+            <li style="margin-bottom: 6px;">Renowned motivational speaker</li>
+            <li style="margin-bottom: 6px;">Advocate for Black education</li>
+            <li style="margin-bottom: 6px;">US Marine veteran's son</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <style>
+        
+
+        /* Video Container */
+        .video-container {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Video Element */
+        #traverzeVideo {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            cursor: pointer;
+            transition: filter 0.6s ease;
+        }
+
+        .video-container:hover #traverzeVideo:not(.playing) {
+            filter: brightness(1.1) contrast(1.05);
+        }
+
+        /* Glassmorphism Overlay */
+        .glass-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(
+                135deg,
+                rgba(15, 15, 23, 0.1) 0%,
+                rgba(25, 25, 35, 0.05) 50%,
+                rgba(15, 15, 23, 0.1) 100%
+            );
+            backdrop-filter: blur(0.5px);
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.8s ease;
+        }
+
+        .video-container:not(.playing) .glass-overlay {
+            opacity: 1;
+        }
+
+        /* Premium Play Button */
+        .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(145deg, 
+                rgba(255, 255, 255, 0.1) 0%,
+                rgba(255, 255, 255, 0.05) 50%,
+                rgba(0, 0, 0, 0.1) 100%);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 20;
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            box-shadow: 
+                0 8px 32px rgba(0, 0, 0, 0.3),
+                0 0 0 0 rgba(255, 255, 255, 0.1),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            overflow: hidden;
+        }
+
+        .play-button::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(45deg, 
+                rgba(255, 255, 255, 0.1),
+                transparent,
+                rgba(255, 255, 255, 0.1));
+            border-radius: 50%;
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .play-button:hover::before {
+            opacity: 1;
+        }
+
+        .play-icon {
+            position: relative;
+            z-index: 3;
+            margin-left: 6px;
+            transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        .play-icon svg {
+            width: 48px;
+            height: 48px;
+            fill: rgba(255, 255, 255, 0.95);
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+        }
+
+        /* Hover Effects */
+        .play-button:hover {
+            transform: translate(-50%, -50%) scale(1.08);
+            background: linear-gradient(145deg, 
+                rgba(255, 255, 255, 0.15) 0%,
+                rgba(255, 255, 255, 0.08) 50%,
+                rgba(0, 0, 0, 0.1) 100%);
+            box-shadow: 
+                0 12px 48px rgba(0, 0, 0, 0.4),
+                0 0 0 8px rgba(255, 255, 255, 0.05),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+        }
+
+        .play-button:hover .play-icon {
+            transform: scale(1.1);
+        }
+
+        .play-button:hover .play-icon svg {
+            fill: rgba(255, 255, 255, 1);
+        }
+
+        .play-button:active {
+            transform: translate(-50%, -50%) scale(1.02);
+            transition: all 0.1s ease;
+        }
+
+        /* Pulse Animation */
+        .pulse-ring {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .pulse-ring-1 {
+            width: 140px;
+            height: 140px;
+            animation: pulse-ring 3s cubic-bezier(0.165, 0.84, 0.44, 1) infinite;
+        }
+
+        .pulse-ring-2 {
+            width: 170px;
+            height: 170px;
+            animation: pulse-ring 3s cubic-bezier(0.165, 0.84, 0.44, 1) infinite 1s;
+        }
+
+        .pulse-ring-3 {
+            width: 200px;
+            height: 200px;
+            animation: pulse-ring 3s cubic-bezier(0.165, 0.84, 0.44, 1) infinite 2s;
+        }
+
+        @keyframes pulse-ring {
+            0% {
+                opacity: 0;
+                transform: translate(-50%, -50%) scale(0.8);
+            }
+            15% {
+                opacity: 0.6;
+            }
+            100% {
+                opacity: 0;
+                transform: translate(-50%, -50%) scale(1.3);
+            }
+        }
+
+        /* Sound Control */
+        .sound-control {
+            position: absolute;
+            bottom: 30px;
+            right: 30px;
+            width: 56px;
+            height: 56px;
+            background: linear-gradient(145deg, 
+                rgba(255, 255, 255, 0.1) 0%,
+                rgba(255, 255, 255, 0.05) 100%);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 50%;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 15;
+            transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+            box-shadow: 
+                0 4px 20px rgba(0, 0, 0, 0.2),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+        }
+
+        .sound-control:hover {
+            transform: scale(1.1);
+            background: linear-gradient(145deg, 
+                rgba(255, 255, 255, 0.15) 0%,
+                rgba(255, 255, 255, 0.08) 100%);
+            box-shadow: 
+                0 6px 28px rgba(0, 0, 0, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.15);
+        }
+
+        .sound-control:active {
+            transform: scale(1.05);
+        }
+
+        .sound-control svg {
+            width: 24px;
+            height: 24px;
+            stroke: rgba(255, 255, 255, 0.9);
+            transition: all 0.3s ease;
+        }
+
+        .sound-control:hover svg {
+            stroke: rgba(255, 255, 255, 1);
+        }
+
+        .sound-control.muted {
+            background: linear-gradient(145deg, 
+                rgba(239, 68, 68, 0.1) 0%,
+                rgba(220, 38, 38, 0.05) 100%);
+            border-color: rgba(239, 68, 68, 0.2);
+        }
+
+        .sound-control.muted:hover {
+            background: linear-gradient(145deg, 
+                rgba(239, 68, 68, 0.15) 0%,
+                rgba(220, 38, 38, 0.08) 100%);
+        }
+
+        .sound-control.muted svg {
+            stroke: rgba(239, 68, 68, 0.9);
+        }
+
+        /* Loading State */
+        .loading-spinner {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 40px;
+            height: 40px;
+            border: 3px solid rgba(255, 255, 255, 0.1);
+            border-top: 3px solid rgba(255, 255, 255, 0.6);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            z-index: 5;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        @keyframes spin {
+            0% { transform: translate(-50%, -50%) rotate(0deg); }
+            100% { transform: translate(-50%, -50%) rotate(360deg); }
+        }
+
+        /* Hide controls when playing */
+        .video-container.playing .play-button {
+            opacity: 0;
+            visibility: hidden;
+            transform: translate(-50%, -50%) scale(0.8);
+            pointer-events: none;
+        }
+
+        .video-container.playing .pulse-ring {
+            animation-play-state: paused;
+            opacity: 0;
+        }
+
+        .video-container.playing .sound-control {
+            display: flex;
+        }
+
+        /* Progress Bar */
+        .progress-container {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: rgba(0, 0, 0, 0.3);
+            opacity: 0;
+            transition: all 0.3s ease;
+            z-index: 10;
+        }
+
+        .video-container.playing .progress-container {
+            opacity: 1;
+        }
+
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, 
+                rgba(255, 255, 255, 0.8) 0%,
+                rgba(255, 255, 255, 0.6) 100%);
+            width: 0%;
+            transition: width 0.1s ease;
+            position: relative;
+        }
+
+        .progress-bar::after {
+            content: '';
+            position: absolute;
+            right: 0;
+            top: -2px;
+            bottom: -2px;
+            width: 8px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .play-button {
+                width: 100px;
+                height: 100px;
+            }
+            
+            .play-icon svg {
+                width: 40px;
+                height: 40px;
+            }
+            
+            .pulse-ring-1 { width: 120px; height: 120px; }
+            .pulse-ring-2 { width: 150px; height: 150px; }
+            .pulse-ring-3 { width: 180px; height: 180px; }
+            
+            .sound-control {
+                width: 50px;
+                height: 50px;
+                bottom: 20px;
+                right: 20px;
+            }
+            
+            .sound-control svg {
+                width: 20px;
+                height: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .play-button {
+                width: 80px;
+                height: 80px;
+            }
+            
+            .play-icon svg {
+                width: 32px;
+                height: 32px;
+            }
+            
+            .pulse-ring-1 { width: 100px; height: 100px; }
+            .pulse-ring-2 { width: 130px; height: 130px; }
+            .pulse-ring-3 { width: 160px; height: 160px; }
+            
+            .sound-control {
+                width: 44px;
+                height: 44px;
+                bottom: 16px;
+                right: 16px;
+            }
+        }
+
+        /* Accessibility */
+        .play-button:focus,
+        .sound-control:focus {
+            outline: none;
+            box-shadow: 
+                0 0 0 3px rgba(255, 255, 255, 0.3),
+                0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Smooth state transitions */
+        .video-container * {
+            transition-timing-function: cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        /* Video fade in effect */
+        #traverzeVideo {
+            opacity: 0;
+            animation: fadeInVideo 1s ease-out 0.5s forwards;
+        }
+
+        @keyframes fadeInVideo {
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Enhanced loading state */
+        .video-container.loading .loading-spinner {
+            opacity: 1;
+        }
+
+        .video-container.loading .play-button {
+            opacity: 0.5;
+            pointer-events: none;
+        }
+    </style>
+
+    <!-- Full Width Video Section -->
+    <div class="video-container" id="videoContainer">
+        <video 
+            poster="https://tverze.com/wp-content/uploads/2025/02/Days-Save-the-Rhinos-Safaris.webp" 
+            loop 
+            playsinline 
+            id="traverzeVideo"
+            preload="metadata"
+        >
+            <source src="https://tverze.com/wp-content/uploads/2025/04/Traverze-Culture.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        
+        <!-- Glassmorphism Overlay -->
+        <div class="glass-overlay"></div>
+        
+        <!-- Premium Play Button -->
+        <button 
+            id="playButton" 
+            class="play-button"
+            aria-label="Play video"
+        >
+            <div class="play-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5v14l11-7z"/>
+                </svg>
+            </div>
+        </button>
+        
+        <!-- Pulse Rings -->
+        <div class="pulse-ring pulse-ring-1"></div>
+        <div class="pulse-ring pulse-ring-2"></div>
+        <div class="pulse-ring pulse-ring-3"></div>
+        
+        <!-- Loading Spinner -->
+        <div class="loading-spinner" id="loadingSpinner"></div>
+        
+        <!-- Sound Control -->
+        <button 
+            id="soundControl" 
+            class="sound-control"
+            aria-label="Toggle sound"
+        >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon id="soundIcon" points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                <path id="soundWave" d="m19.07 4.93-1.41 1.41A8 8 0 0 1 19 12a8 8 0 0 1-1.34 4.66l1.41 1.41A10 10 0 0 0 21 12a10 10 0 0 0-1.93-5.93zM15.54 8.46a5 5 0 0 1 0 7.07l1.41 1.41a7 7 0 0 0 0-9.9z"/>
+            </svg>
+        </button>
+        
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const video = document.getElementById('traverzeVideo');
+            const playButton = document.getElementById('playButton');
+            const soundControl = document.getElementById('soundControl');
+            const soundIcon = document.getElementById('soundIcon');
+            const soundWave = document.getElementById('soundWave');
+            const videoContainer = document.getElementById('videoContainer');
+            const progressBar = document.getElementById('progressBar');
+            const loadingSpinner = document.getElementById('loadingSpinner');
+            
+            let isPlaying = false;
+            
+            // Ensure video is muted initially for autoplay compliance
+            video.muted = true;
+            
+            // Enhanced play functionality
+            function playVideo() {
+                if (video.paused) {
+                    videoContainer.classList.add('loading');
+                    
+                    video.play().then(() => {
+                        videoContainer.classList.remove('loading');
+                        videoContainer.classList.add('playing');
+                        video.classList.add('playing');
+                        isPlaying = true;
+                        
+                        // Smooth transition effect
+                        setTimeout(() => {
+                            playButton.style.opacity = '0';
+                            playButton.style.visibility = 'hidden';
+                        }, 300);
+                    }).catch(error => {
+                        console.log('Video play failed:', error);
+                        videoContainer.classList.remove('loading');
+                    });
+                }
+            }
+            
+            function pauseVideo() {
+                video.pause();
+                videoContainer.classList.remove('playing');
+                video.classList.remove('playing');
+                isPlaying = false;
+                playButton.style.opacity = '1';
+                playButton.style.visibility = 'visible';
+            }
+            
+            // Play button click
+            playButton.addEventListener('click', function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                playVideo();
+            });
+            
+            // Video click to play/pause
+            video.addEventListener('click', function(e) {
+                if (e.target === video) {
+                    if (isPlaying) {
+                        pauseVideo();
+                    } else {
+                        playVideo();
+                    }
+                }
+            });
+            
+            // Keyboard controls
+            document.addEventListener('keydown', function(e) {
+                if (e.code === 'Space') {
+                    e.preventDefault();
+                    if (isPlaying) {
+                        pauseVideo();
+                    } else {
+                        playVideo();
+                    }
+                } else if (e.code === 'KeyM') {
+                    e.preventDefault();
+                    toggleSound();
+                }
+            });
+            
+            // Sound toggle functionality
+            function toggleSound() {
+                if (video.muted) {
+                    video.muted = false;
+                    soundControl.classList.remove('muted');
+                    updateSoundIcon(false);
+                } else {
+                    video.muted = true;
+                    soundControl.classList.add('muted');
+                    updateSoundIcon(true);
+                }
+            }
+            
+            function updateSoundIcon(muted) {
+                if (muted) {
+                    soundIcon.setAttribute('points', '11 5 6 9 2 9 2 15 6 15 11 19 11 5');
+                    soundWave.setAttribute('d', 'M22 9l-6 6M16 9l6 6');
+                } else {
+                    soundIcon.setAttribute('points', '11 5 6 9 2 9 2 15 6 15 11 19 11 5');
+                    soundWave.setAttribute('d', 'm19.07 4.93-1.41 1.41A8 8 0 0 1 19 12a8 8 0 0 1-1.34 4.66l1.41 1.41A10 10 0 0 0 21 12a10 10 0 0 0-1.93-5.93zM15.54 8.46a5 5 0 0 1 0 7.07l1.41 1.41a7 7 0 0 0 0-9.9z');
+                }
+            }
+            
+            soundControl.addEventListener('click', function(e) {
+                e.stopPropagation();
+                toggleSound();
+            });
+            
+            // Progress bar update
+            video.addEventListener('timeupdate', function() {
+                if (video.duration) {
+                    const progress = (video.currentTime / video.duration) * 100;
+                    progressBar.style.width = progress + '%';
+                }
+            });
+            
+            // Video event handlers
+            video.addEventListener('pause', function() {
+                if (!video.ended) {
+                    pauseVideo();
+                }
+            });
+            
+            video.addEventListener('ended', function() {
+                videoContainer.classList.remove('playing');
+                video.classList.remove('playing');
+                isPlaying = false;
+                playButton.style.opacity = '1';
+                playButton.style.visibility = 'visible';
+                progressBar.style.width = '0%';
+            });
+            
+            video.addEventListener('loadstart', function() {
+                videoContainer.classList.add('loading');
+            });
+            
+            video.addEventListener('canplay', function() {
+                videoContainer.classList.remove('loading');
+            });
+            
+            // Initialize sound icon
+            updateSoundIcon(true);
+            
+            // Preload optimization
+            video.load();
+        });
+    </script>
+
+<!-- Registration & Tickets Section -->
+<section style="
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 5rem 1rem;
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  position: relative;
+  overflow: hidden;
+" id="registration">
+  
+  <!-- Background Pattern -->
+  <div style="
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(circle at 25% 25%, rgba(194, 38, 93, 0.05) 0%, transparent 50%),
+                      radial-gradient(circle at 75% 75%, rgba(247, 195, 95, 0.05) 0%, transparent 50%);
+    pointer-events: none;
+  "></div>
+  
+  <div style="
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 2;
+  ">
+    
+    <!-- Section Header -->
+    <div style="text-align: center; margin-bottom: 4rem;">
+      <h2 style="
+        font-size: clamp(2.5rem, 5vw, 3.2rem);
+        font-weight: 700;
+        color: #212529;
+        margin-bottom: 1rem;
+        background: linear-gradient(90deg, #C2265D 0%, #962a77 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      ">Registration & Tickets</h2>
+      <div style="
+        width: 100px;
+        height: 4px;
+        background: linear-gradient(90deg, #C2265D, #962a77);
+        margin: 0 auto 1.5rem;
+        border-radius: 2px;
+      "></div>
+      <p style="
+        font-size: clamp(1.1rem, 2vw, 1.3rem);
+        color: #6c757d;
+        max-width: 800px;
+        margin: 0 auto;
+        line-height: 1.7;
+        font-weight: 300;
+      ">Choose your Journey Back to Eden experience. Each package offers unique opportunities for cultural reconnection, business networking, and personal transformation.</p>
+    </div>
+
+    <!-- Packages Grid -->
+    <div style="
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+      gap: 2rem;
+      margin-bottom: 3rem;
+    ">
+
+      <!-- 12-Day Packages -->
+      <div style="
+        background: white;
+        border-radius: 24px;
+        padding: 0;
+        box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+        transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        position: relative;
+        overflow: hidden;
+        border: 1px solid rgba(194, 38, 93, 0.1);
+      " onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 30px 80px rgba(194, 38, 93, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 20px 60px rgba(0,0,0,0.1)'">
+        
+        <!-- Package Header -->
+        <div style="
+          background: linear-gradient(135deg, #C2265D 0%, #962a77 100%);
+          color: white;
+          padding: 2rem;
+          text-align: center;
+          position: relative;
+        ">
+          <div style="
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            width: 80px;
+            height: 80px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+          "></div>
+          <div style="
+            background: rgba(255,255,255,0.2);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+            display: inline-block;
+          ">PREMIUM EXPERIENCE</div>
+          <h3 style="
+            font-size: 2rem;
+            font-weight: 700;
+            margin: 0 0 0.5rem 0;
+            letter-spacing: -0.5px;
+          ">12-Day Journey</h3>
+          <p style="
+            font-size: 1rem;
+            opacity: 0.9;
+            margin: 0;
+          ">December 28 - January 8</p>
+        </div>
+
+        <!-- Package Content -->
+        <div style="padding: 2rem;">
+          
+          <!-- Pricing Options -->
+          <div style="margin-bottom: 2rem;">
+            <div style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              padding: 1rem;
+              background: rgba(194, 38, 93, 0.05);
+              border-radius: 12px;
+              margin-bottom: 1rem;
+              border-left: 4px solid #C2265D;
+            ">
+              <div>
+                <div style="font-weight: 600; color: #212529;">Single Occupancy</div>
+                <div style="font-size: 0.9rem; color: #6c757d;">Private luxury accommodation</div>
+              </div>
+              <div style="
+                font-size: 1.8rem;
+                font-weight: 700;
+                color: #C2265D;
+              ">$5,915</div>
+            </div>
+            
+            <div style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              padding: 1rem;
+              background: rgba(150, 42, 119, 0.05);
+              border-radius: 12px;
+              border-left: 4px solid #962a77;
+            ">
+              <div>
+                <div style="font-weight: 600; color: #212529;">Double Occupancy</div>
+                <div style="font-size: 0.9rem; color: #6c757d;">Shared luxury accommodation</div>
+              </div>
+              <div style="
+                font-size: 1.8rem;
+                font-weight: 700;
+                color: #962a77;
+              ">$5,194</div>
+            </div>
+          </div>
+
+          <!-- What's Included -->
+          <div style="margin-bottom: 2rem;">
+            <h4 style="
+              font-size: 1.2rem;
+              font-weight: 600;
+              color: #212529;
+              margin-bottom: 1rem;
+              display: flex;
+              align-items: center;
+              gap: 8px;
+            ">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C2265D" stroke-width="2">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+              Premium Package Includes
+            </h4>
+            <div style="
+              display: grid;
+              grid-template-columns: 1fr 1fr;
+              gap: 0.5rem;
+              font-size: 0.95rem;
+              color: #555;
+            ">
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                4 & 5 Star Hotels
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                All Meals Daily
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                Airport Transfers
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                Conference Access
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                Real Estate Tours
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                Mombasa Coast Trip
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                Safari Experience
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                Cultural Ceremonies
+              </div>
+            </div>
+          </div>
+
+          <!-- Booking Buttons -->
+          <div style="display: flex; flex-direction: column; gap: 1rem;">
+            <button onclick="window.open('https://tverze.com/product/a-12-day-journey-back-to-eden-from-december-28-january-8-single-occupancy/', '_blank')" style="
+              width: 100%;
+              background: linear-gradient(135deg, #C2265D 0%, #962a77 100%);
+              color: white;
+              border: none;
+              padding: 1rem 2rem;
+              border-radius: 12px;
+              font-weight: 600;
+              font-size: 1rem;
+              cursor: pointer;
+              transition: all 0.3s ease;
+              text-transform: uppercase;
+              letter-spacing: 0.5px;
+            " onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 25px rgba(194, 38, 93, 0.3)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+              Book Single Occupancy - $5,915
+            </button>
+            <button onclick="window.open('https://tverze.com/product/a-12-day-journey-back-to-eden-from-december-28-january-8-double-occupancy/', '_blank')" style="
+              width: 100%;
+              background: transparent;
+              color: #962a77;
+              border: 2px solid #962a77;
+              padding: 1rem 2rem;
+              border-radius: 12px;
+              font-weight: 600;
+              font-size: 1rem;
+              cursor: pointer;
+              transition: all 0.3s ease;
+              text-transform: uppercase;
+              letter-spacing: 0.5px;
+            " onmouseover="this.style.background='#962a77'; this.style.color='white'" onmouseout="this.style.background='transparent'; this.style.color='#962a77'">
+              Book Double Occupancy - $5,194
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7-Day Packages -->
+      <div style="
+        background: white;
+        border-radius: 24px;
+        padding: 0;
+        box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+        transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        position: relative;
+        overflow: hidden;
+        border: 1px solid rgba(42, 100, 150, 0.1);
+      " onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 30px 80px rgba(42, 100, 150, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 20px 60px rgba(0,0,0,0.1)'">
+        
+        <!-- Package Header -->
+        <div style="
+          background: linear-gradient(135deg, #2a6496 0%, #1a4971 100%);
+          color: white;
+          padding: 2rem;
+          text-align: center;
+          position: relative;
+        ">
+          <div style="
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            width: 80px;
+            height: 80px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+          "></div>
+          <div style="
+            background: rgba(255,255,255,0.2);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+            display: inline-block;
+          ">POPULAR CHOICE</div>
+          <h3 style="
+            font-size: 2rem;
+            font-weight: 700;
+            margin: 0 0 0.5rem 0;
+            letter-spacing: -0.5px;
+          ">7-Day Journey</h3>
+          <p style="
+            font-size: 1rem;
+            opacity: 0.9;
+            margin: 0;
+          ">December 28 - January 4</p>
+        </div>
+
+        <!-- Package Content -->
+        <div style="padding: 2rem;">
+          
+          <!-- Pricing Options -->
+          <div style="margin-bottom: 2rem;">
+            <div style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              padding: 1rem;
+              background: rgba(42, 100, 150, 0.05);
+              border-radius: 12px;
+              margin-bottom: 1rem;
+              border-left: 4px solid #2a6496;
+            ">
+              <div>
+                <div style="font-weight: 600; color: #212529;">Single Occupancy</div>
+                <div style="font-size: 0.9rem; color: #6c757d;">Private accommodation</div>
+              </div>
+              <div style="
+                font-size: 1.8rem;
+                font-weight: 700;
+                color: #2a6496;
+              ">$5,251</div>
+            </div>
+            
+            <div style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              padding: 1rem;
+              background: rgba(26, 73, 113, 0.05);
+              border-radius: 12px;
+              border-left: 4px solid #1a4971;
+            ">
+              <div>
+                <div style="font-weight: 600; color: #212529;">Double Occupancy</div>
+                <div style="font-size: 0.9rem; color: #6c757d;">Shared accommodation</div>
+              </div>
+              <div style="
+                font-size: 1.8rem;
+                font-weight: 700;
+                color: #1a4971;
+              ">$4,685</div>
+            </div>
+          </div>
+
+          <!-- What's Included -->
+          <div style="margin-bottom: 2rem;">
+            <h4 style="
+              font-size: 1.2rem;
+              font-weight: 600;
+              color: #212529;
+              margin-bottom: 1rem;
+              display: flex;
+              align-items: center;
+              gap: 8px;
+            ">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2a6496" stroke-width="2">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+              Essential Package Includes
+            </h4>
+            <div style="
+              display: grid;
+              grid-template-columns: 1fr 1fr;
+              gap: 0.5rem;
+              font-size: 0.95rem;
+              color: #555;
+            ">
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                4 Star Hotels
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                2 Meals Daily
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                Airport Transfers
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                Conference Access
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                Safari Experience
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                Cultural Events
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                Naming Ceremony
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                New Year Celebration
+              </div>
+            </div>
+          </div>
+
+          <!-- Booking Buttons -->
+          <div style="display: flex; flex-direction: column; gap: 1rem;">
+            <button onclick="window.open('https://tverze.com/product/7-day-tour-from-dec-29-2025-jan-3-2026/', '_blank')" style="
+              width: 100%;
+              background: linear-gradient(135deg, #2a6496 0%, #1a4971 100%);
+              color: white;
+              border: none;
+              padding: 1rem 2rem;
+              border-radius: 12px;
+              font-weight: 600;
+              font-size: 1rem;
+              cursor: pointer;
+              transition: all 0.3s ease;
+              text-transform: uppercase;
+              letter-spacing: 0.5px;
+            " onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 25px rgba(42, 100, 150, 0.3)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+              Book Single Occupancy - $5,251
+            </button>
+            <button onclick="window.open('https://tverze.com/product/7-day-december-27-2025-january-2-2026/', '_blank')" style="
+              width: 100%;
+              background: transparent;
+              color: #1a4971;
+              border: 2px solid #1a4971;
+              padding: 1rem 2rem;
+              border-radius: 12px;
+              font-weight: 600;
+              font-size: 1rem;
+              cursor: pointer;
+              transition: all 0.3s ease;
+              text-transform: uppercase;
+              letter-spacing: 0.5px;
+            " onmouseover="this.style.background='#1a4971'; this.style.color='white'" onmouseout="this.style.background='transparent'; this.style.color='#1a4971'">
+              Book Double Occupancy - $4,685
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Local Kenyans Package -->
+      <div style="
+        background: white;
+        border-radius: 24px;
+        padding: 0;
+        box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+        transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        position: relative;
+        overflow: hidden;
+        border: 1px solid rgba(247, 195, 95, 0.2);
+      " onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 30px 80px rgba(247, 195, 95, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 20px 60px rgba(0,0,0,0.1)'">
+        
+        <!-- Package Header -->
+        <div style="
+          background: linear-gradient(135deg, #f7c35f 0%, #e8a413 100%);
+          color: white;
+          padding: 2rem;
+          text-align: center;
+          position: relative;
+        ">
+          <div style="
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            width: 80px;
+            height: 80px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+          "></div>
+          <div style="
+            background: rgba(255,255,255,0.2);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+            display: inline-block;
+          ">LOCAL ACCESS</div>
+          <h3 style="
+            font-size: 2rem;
+            font-weight: 700;
+            margin: 0 0 0.5rem 0;
+            letter-spacing: -0.5px;
+          ">Kenyan Residents</h3>
+          <p style="
+            font-size: 1rem;
+            opacity: 0.9;
+            margin: 0;
+          ">3-Day Conference Access</p>
+        </div>
+
+        <!-- Package Content -->
+        <div style="padding: 2rem;">
+          
+          <!-- Pricing -->
+          <div style="margin-bottom: 2rem;">
+            <div style="
+              text-align: center;
+              padding: 2rem;
+              background: rgba(247, 195, 95, 0.05);
+              border-radius: 16px;
+              border-left: 4px solid #f7c35f;
+            ">
+              <div style="
+                font-size: 3rem;
+                font-weight: 700;
+                color: #f7c35f;
+                line-height: 1;
+                margin-bottom: 0.5rem;
+              ">$60</div>
+              <div style="
+                font-size: 1rem;
+                color: #6c757d;
+                font-weight: 500;
+              ">per person</div>
+            </div>
+          </div>
+
+          <!-- What's Included -->
+          <div style="margin-bottom: 2rem;">
+            <h4 style="
+              font-size: 1.2rem;
+              font-weight: 600;
+              color: #212529;
+              margin-bottom: 1rem;
+              display: flex;
+              align-items: center;
+              gap: 8px;
+            ">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f7c35f" stroke-width="2">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+              Local Package Includes
+            </h4>
+            <div style="
+              display: grid;
+              grid-template-columns: 1fr;
+              gap: 0.8rem;
+              font-size: 0.95rem;
+              color: #555;
+            ">
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                Full Conference Access (3 Days)
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                Keynote Speaker Sessions
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                Networking Opportunities
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                Cultural Expo Access
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                Business Forum Participation
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                New Year's Eve Celebration
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                Certificate of Participation
+              </div>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#28a745" stroke-width="2">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+                Welcome Package
+              </div>
+            </div>
+          </div>
+
+          <!-- Booking Button -->
+          <div style="display: flex; flex-direction: column; gap: 1rem;">
+            <button onclick="window.open('https://tverze.com/product/2-day-event-for-local-kenyans-journey-back-to-eden-summit/', '_blank')" style="
+              width: 100%;
+              background: linear-gradient(135deg, #f7c35f 0%, #e8a413 100%);
+              color: white;
+              border: none;
+              padding: 1.2rem 2rem;
+              border-radius: 12px;
+              font-weight: 600;
+              font-size: 1rem;
+              cursor: pointer;
+              transition: all 0.3s ease;
+              text-transform: uppercase;
+              letter-spacing: 0.5px;
+            " onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 25px rgba(247, 195, 95, 0.3)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+              Register Now - $60
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+     
+</section>
+
+<!-- Responsive Styles -->
+<style>
+  @media (max-width: 1200px) {
+    div[style*="grid-template-columns: repeat(auto-fit, minmax(380px, 1fr))"] {
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)) !important;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    div[style*="grid-template-columns: repeat(auto-fit, minmax(350px, 1fr))"] {
+      grid-template-columns: 1fr !important;
+      gap: 1.5rem !important;
+    }
+    
+    div[style*="padding: 2rem;"] {
+      padding: 1.5rem !important;
+    }
+    
+    div[style*="grid-template-columns: 1fr 1fr;"] {
+      grid-template-columns: 1fr !important;
+    }
+    
+    h2[style*="font-size: clamp(2.5rem, 5vw, 3.2rem)"] {
+      font-size: clamp(2rem, 5vw, 2.5rem) !important;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    section[style*="padding: 5rem 1rem"] {
+      padding: 3rem 0.75rem !important;
+    }
+    
+    div[style*="border-radius: 24px"] {
+      border-radius: 16px !important;
+    }
+    
+    button[style*="padding: 1rem 2rem"] {
+      padding: 0.875rem 1.5rem !important;
+      font-size: 0.9rem !important;
+    }
+  }
+</style>
+
+    
+  <!-- Itinerary Section -->
+<div id="itinerary" style="background: #fff; padding: 5% 5%;">
+  <div style="max-width: 1200px; margin: 0 auto;">
+    <h2 style="text-align: center; font-size: clamp(1.8rem, 4vw, 2.5rem); margin-bottom: 50px; color: #222; position: relative;">
+      <span style="display: inline-block; position: relative;">
+        Tour Itinerary
+        <span style="position: absolute; bottom: -10px; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, #fff, #C2265D);"></span>
+      </span>
+    </h2>
+  <!-- Download Buttons -->
+  <div style="text-align: center; margin-top: 40px;">
+    <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+      <a href="https://tverze.com/wp-content/uploads/2025/04/7-DAY-ITINERARY-Journey-Back-To-Eden.doc.pdf" 
+         style="background: #C2265D; color: white; padding: 12px 25px; border-radius: 50px; font-weight: 600; text-decoration: none; font-size: clamp(0.9rem, 2vw, 1rem); display: inline-flex; align-items: center; gap: 8px;"
+         download="7-Day-Journey-Back-To-Eden-Itinerary.pdf">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="7 10 12 15 17 10"></polyline>
+          <line x1="12" y1="15" x2="12" y2="3"></line>
+        </svg>
+        Download 7-Day Itinerary
+      </a>
+      <a href="https://tverze.com/wp-content/uploads/2025/04/12-Day-Itinerary-final-JBE.docx" 
+         style="background: transparent; color: #C2265D; padding: 12px 25px; border-radius: 50px; font-weight: 600; text-decoration: none; border: 2px solid #C2265D; font-size: clamp(0.9rem, 2vw, 1rem); display: inline-flex; align-items: center; gap: 8px;"
+         download="12-Day-Journey-Back-To-Eden-Itinerary.docx">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="7 10 12 15 17 10"></polyline>
+          <line x1="12" y1="15" x2="12" y2="3"></line>
+        </svg>
+        Download 12-Day Itinerary
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- Pricing Section 
+<div id="pricing" style="max-width: 1200px; margin: 5% auto; padding: 0 5%;">
+  <h2 style="text-align: center; font-size: clamp(1.8rem, 4vw, 2.5rem); margin-bottom: 40px; color: #222;">Pricing Packages</h2>
+  
+  <div style="overflow-x: auto; -webkit-overflow-scrolling: touch;">
+    <table style="width: 100%; border-collapse: collapse; margin: 30px auto; box-shadow: 0 5px 15px rgba(0,0,0,0.08); overflow: hidden; border-radius: 10px; min-width: 280px;">
+      <thead>
+        <tr>
+          <th style="background: linear-gradient(135deg, #C2265D 0%, #962a77 100%); color: #fff; padding: clamp(12px, 2vw, 15px); text-align: left; font-size: clamp(0.9rem, 2vw, 1.1rem); font-weight: 600; letter-spacing: 0.5px; border: none;">Package</th>
+          <th style="background: linear-gradient(135deg, #C2265D 0%, #7b2d85 100%); color: #fff; padding: clamp(12px, 2vw, 15px); text-align: center; font-size: clamp(0.9rem, 2vw, 1.1rem); font-weight: 600; letter-spacing: 0.5px; border: none;">7-Day</th>
+          <th style="background: linear-gradient(135deg, #C2265D 0%, #7b2d85 100%); color: #fff; padding: clamp(12px, 2vw, 15px); text-align: center; font-size: clamp(0.9rem, 2vw, 1.1rem); font-weight: 600; letter-spacing: 0.5px; border: none;">12-Day</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding: clamp(12px, 2vw, 15px); border-bottom: 1px solid #f0f0f0; background-color: #fff; font-weight: 500; color: #444; font-size: clamp(0.9rem, 2vw, 1rem);">Single Occupancy</td>
+          <td style="padding: clamp(12px, 2vw, 15px); border-bottom: 1px solid #f0f0f0; text-align: center; background-color: #fff; font-weight: 700; color: #2a6496; font-size: clamp(0.9rem, 2vw, 1.1rem);">$5,251</td>
+          <td style="padding: clamp(12px, 2vw, 15px); border-bottom: 1px solid #f0f0f0; text-align: center; background-color: #fff; font-weight: 700; color: #2a6496; font-size: clamp(0.9rem, 2vw, 1.1rem);">$5,915</td>
+        </tr>
+        <tr>
+          <td style="padding: clamp(12px, 2vw, 15px); border-bottom: 1px solid #f0f0f0; background-color: #f9f9f9; font-weight: 500; color: #444; font-size: clamp(0.9rem, 2vw, 1rem);">Double Occupancy</td>
+          <td style="padding: clamp(12px, 2vw, 15px); border-bottom: 1px solid #f0f0f0; text-align: center; background-color: #f9f9f9; font-weight: 700; color: #2a6496; font-size: clamp(0.9rem, 2vw, 1.1rem);">$4,685</td>
+          <td style="padding: clamp(12px, 2vw, 15px); border-bottom: 1px solid #f0f0f0; text-align: center; background-color: #f9f9f9; font-weight: 700; color: #2a6496; font-size: clamp(0.9rem, 2vw, 1.1rem);">$5,194</td>
+        </tr>
+        <tr>
+          <td style="padding: clamp(12px, 2vw, 15px); background-color: #fff; font-weight: 500; color: #444; font-size: clamp(0.9rem, 2vw, 1rem);">Corporate Group (10+ people)-7 Day Tour</td>
+          <td style="padding: clamp(12px, 2vw, 15px); text-align: center; background-color: #fff; font-weight: 700; color: #2a6496; font-size: clamp(0.9rem, 2vw, 1.1rem);" colspan="2">$4,951 per person</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  </div>-->
+  
+  
+  
+
+<!-- Responsive Media Queries -->
+<style>
+    @media (max-width: 1024px) {
+        div[style*="grid-template-columns: repeat(2, 1fr)"] {
+            grid-template-columns: 1fr !important;
+        }
+    }
+    @media (max-width: 768px) {
+        h1[style*="font-size: 2.8rem"] {
+            font-size: 2.2rem !important;
+        }
+        h2[style*="font-size: 1.8rem"] {
+            font-size: 1.4rem !important;
+        }
+        div[style*="padding: 40px;"] {
+            padding: 25px !important;
+        }
+    }
+    @media (max-width: 480px) {
+        ul[style*="grid-template-columns: repeat(2, 1fr)"] {
+            grid-template-columns: 1fr !important;
+        }
+        div[style*="display: grid; grid-template-columns: repeat(3, 1fr)"] {
+            grid-template-columns: repeat(2, 1fr) !important;
+        }
+    }
+</style>
+
+</div></div>
+
+<!-- What's Included/Excluded Section -->
+<div style="
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 4rem 2rem;
+  margin: 2rem 0;
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+">
+  <div style="
+    max-width: 1200px;
+    margin: 0 auto;
+  ">
+    <!-- Section Header -->
+    <div style="text-align: center; margin-bottom: 3rem;">
+      <h2 style="
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: #212529;
+        margin-bottom: 1rem;
+        background: linear-gradient(90deg, #C2265D 0%, #962a77 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      ">What's Included & Excluded</h2>
+      <div style="
+        width: 80px;
+        height: 3px;
+        background: linear-gradient(90deg, #C2265D, #962a77);
+        margin: 0 auto;
+        border-radius: 2px;
+      "></div>
+    </div>
+
+    <!-- Main Content Grid -->
+    <div style="
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: start;
+    " class="responsive-grid">
+      
+      <!-- What's Included -->
+      <div style="
+        background: white;
+        border-radius: 16px;
+        padding: 2.5rem;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        border-left: 5px solid #28a745;
+        position: relative;
+        overflow: hidden;
+      ">
+        <!-- Background Pattern -->
+        <div style="
+          position: absolute;
+          top: -50px;
+          right: -50px;
+          width: 100px;
+          height: 100px;
+          background: linear-gradient(45deg, #28a745, #20c997);
+          border-radius: 50%;
+          opacity: 0.1;
+        "></div>
+        
+        <div style="
+          display: flex;
+          align-items: center;
+          margin-bottom: 2rem;
+        ">
+          <div style="
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #28a745, #20c997);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 1rem;
+            box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+          ">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+            </svg>
+          </div>
+          <h3 style="
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: #212529;
+            margin: 0;
+          ">What's Included</h3>
+        </div>
+
+        <div style="
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 1rem;
+        " class="included-grid">
+          <div style="
+            display: flex;
+            align-items: center;
+            padding: 0.75rem;
+            background: rgba(40, 167, 69, 0.05);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+          " onmouseover="this.style.background='rgba(40, 167, 69, 0.1)'" onmouseout="this.style.background='rgba(40, 167, 69, 0.05)'">
+            <div style="
+              width: 20px;
+              height: 20px;
+              background: #28a745;
+              border-radius: 50%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              margin-right: 0.75rem;
+              flex-shrink: 0;
+            ">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="white">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+            </div>
+            <span style="font-size: 0.95rem; color: #495057; font-weight: 500;">4 & 5 Star accommodation</span>
+          </div>
+
+          <div style="
+            display: flex;
+            align-items: center;
+            padding: 0.75rem;
+            background: rgba(40, 167, 69, 0.05);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+          " onmouseover="this.style.background='rgba(40, 167, 69, 0.1)'" onmouseout="this.style.background='rgba(40, 167, 69, 0.05)'">
+            <div style="
+              width: 20px;
+              height: 20px;
+              background: #28a745;
+              border-radius: 50%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              margin-right: 0.75rem;
+              flex-shrink: 0;
+            ">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="white">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+            </div>
+            <span style="font-size: 0.95rem; color: #495057; font-weight: 500;">3 Day JBE Conference</span>
+          </div>
+
+          <div style="
+            display: flex;
+            align-items: center;
+            padding: 0.75rem;
+            background: rgba(40, 167, 69, 0.05);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+          " onmouseover="this.style.background='rgba(40, 167, 69, 0.1)'" onmouseout="this.style.background='rgba(40, 167, 69, 0.05)'">
+            <div style="
+              width: 20px;
+              height: 20px;
+              background: #28a745;
+              border-radius: 50%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              margin-right: 0.75rem;
+              flex-shrink: 0;
+            ">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="white">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+            </div>
+            <span style="font-size: 0.95rem; color: #495057; font-weight: 500;">Ground transportation</span>
+          </div>
+
+          <div style="
+            display: flex;
+            align-items: center;
+            padding: 0.75rem;
+            background: rgba(40, 167, 69, 0.05);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+          " onmouseover="this.style.background='rgba(40, 167, 69, 0.1)'" onmouseout="this.style.background='rgba(40, 167, 69, 0.05)'">
+            <div style="
+              width: 20px;
+              height: 20px;
+              background: #28a745;
+              border-radius: 50%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              margin-right: 0.75rem;
+              flex-shrink: 0;
+            ">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="white">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+            </div>
+            <span style="font-size: 0.95rem; color: #495057; font-weight: 500;">2 meals daily</span>
+          </div>
+
+          <div style="
+            display: flex;
+            align-items: center;
+            padding: 0.75rem;
+            background: rgba(40, 167, 69, 0.05);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+          " onmouseover="this.style.background='rgba(40, 167, 69, 0.1)'" onmouseout="this.style.background='rgba(40, 167, 69, 0.05)'">
+            <div style="
+              width: 20px;
+              height: 20px;
+              background: #28a745;
+              border-radius: 50%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              margin-right: 0.75rem;
+              flex-shrink: 0;
+            ">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="white">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+            </div>
+            <span style="font-size: 0.95rem; color: #495057; font-weight: 500;">All excursion fees</span>
+          </div>
+
+          <div style="
+            display: flex;
+            align-items: center;
+            padding: 0.75rem;
+            background: rgba(40, 167, 69, 0.05);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+          " onmouseover="this.style.background='rgba(40, 167, 69, 0.1)'" onmouseout="this.style.background='rgba(40, 167, 69, 0.05)'">
+            <div style="
+              width: 20px;
+              height: 20px;
+              background: #28a745;
+              border-radius: 50%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              margin-right: 0.75rem;
+              flex-shrink: 0;
+            ">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="white">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+            </div>
+            <span style="font-size: 0.95rem; color: #495057; font-weight: 500;">Inter country flights</span>
+          </div>
+
+          <div style="
+            display: flex;
+            align-items: center;
+            padding: 0.75rem;
+            background: rgba(40, 167, 69, 0.05);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+          " onmouseover="this.style.background='rgba(40, 167, 69, 0.1)'" onmouseout="this.style.background='rgba(40, 167, 69, 0.05)'">
+            <div style="
+              width: 20px;
+              height: 20px;
+              background: #28a745;
+              border-radius: 50%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              margin-right: 0.75rem;
+              flex-shrink: 0;
+            ">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="white">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+            </div>
+            <span style="font-size: 0.95rem; color: #495057; font-weight: 500;">Real Estate Tours</span>
+          </div>
+
+          <div style="
+            display: flex;
+            align-items: center;
+            padding: 0.75rem;
+            background: rgba(40, 167, 69, 0.05);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+          " onmouseover="this.style.background='rgba(40, 167, 69, 0.1)'" onmouseout="this.style.background='rgba(40, 167, 69, 0.05)'">
+            <div style="
+              width: 20px;
+              height: 20px;
+              background: #28a745;
+              border-radius: 50%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              margin-right: 0.75rem;
+              flex-shrink: 0;
+            ">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="white">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+            </div>
+            <span style="font-size: 0.95rem; color: #495057; font-weight: 500;">Naming Ceremony</span>
+          </div>
+
+          <div style="
+            display: flex;
+            align-items: center;
+            padding: 0.75rem;
+            background: rgba(40, 167, 69, 0.05);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+          " onmouseover="this.style.background='rgba(40, 167, 69, 0.1)'" onmouseout="this.style.background='rgba(40, 167, 69, 0.05)'">
+            <div style="
+              width: 20px;
+              height: 20px;
+              background: #28a745;
+              border-radius: 50%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              margin-right: 0.75rem;
+              flex-shrink: 0;
+            ">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="white">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+            </div>
+            <span style="font-size: 0.95rem; color: #495057; font-weight: 500;">Humanitarian Day</span>
+          </div>
+
+          <div style="
+            display: flex;
+            align-items: center;
+            padding: 0.75rem;
+            background: rgba(40, 167, 69, 0.05);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+          " onmouseover="this.style.background='rgba(40, 167, 69, 0.1)'" onmouseout="this.style.background='rgba(40, 167, 69, 0.05)'">
+            <div style="
+              width: 20px;
+              height: 20px;
+              background: #28a745;
+              border-radius: 50%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              margin-right: 0.75rem;
+              flex-shrink: 0;
+            ">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="white">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+            </div>
+            <span style="font-size: 0.95rem; color: #495057; font-weight: 500;">Airport transfers</span>
+          </div>
+
+          <div style="
+            display: flex;
+            align-items: center;
+            padding: 0.75rem;
+            background: rgba(40, 167, 69, 0.05);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+          " onmouseover="this.style.background='rgba(40, 167, 69, 0.1)'" onmouseout="this.style.background='rgba(40, 167, 69, 0.05)'">
+            <div style="
+              width: 20px;
+              height: 20px;
+              background: #28a745;
+              border-radius: 50%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              margin-right: 0.75rem;
+              flex-shrink: 0;
+            ">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="white">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+            </div>
+            <span style="font-size: 0.95rem; color: #495057; font-weight: 500;">24 hr concierge</span>
+          </div>
+
+          <div style="
+            display: flex;
+            align-items: center;
+            padding: 0.75rem;
+            background: rgba(40, 167, 69, 0.05);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+          " onmouseover="this.style.background='rgba(40, 167, 69, 0.1)'" onmouseout="this.style.background='rgba(40, 167, 69, 0.05)'">
+            <div style="
+              width: 20px;
+              height: 20px;
+              background: #28a745;
+              border-radius: 50%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              margin-right: 0.75rem;
+              flex-shrink: 0;
+            ">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="white">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+            </div>
+            <span style="font-size: 0.95rem; color: #495057; font-weight: 500;">Payment Plans</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- What's Not Included -->
+      <div style="
+        background: white;
+        border-radius: 16px;
+        padding: 2.5rem;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        border-left: 5px solid #dc3545;
+        position: relative;
+        overflow: hidden;
+      ">
+        <!-- Background Pattern -->
+        <div style="
+          position: absolute;
+          top: -50px;
+          right: -50px;
+          width: 100px;
+          height: 100px;
+          background: linear-gradient(45deg, #dc3545, #e74c3c);
+          border-radius: 50%;
+          opacity: 0.1;
+        "></div>
+        
+        <div style="
+          display: flex;
+          align-items: center;
+          margin-bottom: 2rem;
+        ">
+          <div style="
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #dc3545, #e74c3c);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 1rem;
+            box-shadow: 0 4px 15px rgba(220, 53, 69, 0.3);
+          ">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+              <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+            </svg>
+          </div>
+          <h3 style="
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: #212529;
+            margin: 0;
+          ">What's Not Included</h3>
+        </div>
+
+        <div style="
+          display: grid;
+          grid-template-columns: 1fr;
+          gap: 1rem;
+        ">
+          <div style="
+            display: flex;
+            align-items: center;
+            padding: 1rem;
+            background: rgba(220, 53, 69, 0.05);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+          " onmouseover="this.style.background='rgba(220, 53, 69, 0.1)'" onmouseout="this.style.background='rgba(220, 53, 69, 0.05)'">
+            <div style="
+              width: 20px;
+              height: 20px;
+              background: #dc3545;
+              border-radius: 50%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              margin-right: 0.75rem;
+              flex-shrink: 0;
+            ">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="white">
+                <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+              </svg>
+            </div>
+            <span style="font-size: 1rem; color: #495057; font-weight: 500;">International Flights</span>
+          </div>
+
+          <div style="
+            display: flex;
+            align-items: center;
+            padding: 1rem;
+            background: rgba(220, 53, 69, 0.05);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+          " onmouseover="this.style.background='rgba(220, 53, 69, 0.1)'" onmouseout="this.style.background='rgba(220, 53, 69, 0.05)'">
+            <div style="
+              width: 20px;
+              height: 20px;
+              background: #dc3545;
+              border-radius: 50%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              margin-right: 0.75rem;
+              flex-shrink: 0;
+            ">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="white">
+                <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+              </svg>
+            </div>
+            <span style="font-size: 1rem; color: #495057; font-weight: 500;">Taxes (not in pricing)</span>
+          </div>
+
+          <div style="
+            display: flex;
+            align-items: center;
+            padding: 1rem;
+            background: rgba(220, 53, 69, 0.05);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+          " onmouseover="this.style.background='rgba(220, 53, 69, 0.1)'" onmouseout="this.style.background='rgba(220, 53, 69, 0.05)'">
+            <div style="
+              width: 20px;
+              height: 20px;
+              background: #dc3545;
+              border-radius: 50%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              margin-right: 0.75rem;
+              flex-shrink: 0;
+            ">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="white">
+                <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+              </svg>
+            </div>
+            <span style="font-size: 1rem; color: #495057; font-weight: 500;">Tips/extra charges</span>
+          </div>
+
+          <!-- Note Section -->
+          <div style="
+            background: rgba(255, 193, 7, 0.1);
+            border: 1px solid rgba(255, 193, 7, 0.3);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-top: 1rem;
+          ">
+            <div style="
+              display: flex;
+              align-items: center;
+              margin-bottom: 0.5rem;
+            ">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="#ffc107" style="margin-right: 0.5rem;">
+                <path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/>
+              </svg>
+              <span style="font-weight: 600; color: #495057;">Important Note</span>
+            </div>
+            <p style="
+              font-size: 0.9rem;
+              color: #495057;
+              margin: 0;
+              line-height: 1.5;
+            ">All international flights must be booked separately. We recommend booking flights that arrive by December 28th and depart after January 4th (7-day) or January 8th (12-day).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  /* Responsive Styles */
+  @media (max-width: 768px) {
+    .responsive-grid {
+      grid-template-columns: 1fr !important;
+      gap: 2rem !important;
+    }
+    
+    .included-grid {
+      grid-template-columns: 1fr !important;
+    }
+    
+    div[style*="padding: 4rem 2rem"] {
+      padding: 2rem 1rem !important;
+    }
+    
+    div[style*="padding: 2.5rem"] {
+      padding: 1.5rem !important;
+    }
+    
+    h2[style*="font-size: 2.5rem"] {
+      font-size: 2rem !important;
+    }
+    
+    h3[style*="font-size: 1.8rem"] {
+      font-size: 1.5rem !important;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    div[style*="padding: 4rem 2rem"] {
+      padding: 1.5rem 0.75rem !important;
+    }
+    
+    div[style*="gap: 3rem"] {
+      gap: 1.5rem !important;
+    }
+    
+    h2[style*="font-size: 2.5rem"] {
+      font-size: 1.75rem !important;
+    }
+    
+    div[style*="width: 50px; height: 50px"] {
+      width: 40px !important;
+      height: 40px !important;
+    }
+    
+    svg[width="24"] {
+      width: 20px !important;
+      height: 20px !important;
+    }
+  }
+</style>
+<style>
+  @media (min-width: 768px) {
+    div[style*="grid-template-columns: 1fr;"] {
+      grid-template-columns: 1fr 1fr !important;
+    }
+    div[style*="grid-template-columns: 1fr;"] > div:first-child {
+      padding-right: 30px;
+    }
+    div[style*="width: 100%; height: 1px;"] {
+      display: none !important;
+    }
+    div[style*="grid-template-columns: 1fr;"] > div:last-child {
+      padding-left: 30px;
+      position: relative;
+    }
+    div[style*="grid-template-columns: 1fr;"] > div:last-child::before {
+      content: "";
+      position: absolute;
+      left: -15px;
+      top: 0;
+      bottom: 0;
+      width: 1px;
+      background: #ddd;
+    }
+    div[style*="grid-template-columns: 1fr;"] > div:first-child > div[style*="grid-template-columns: 1fr;"] {
+      grid-template-columns: 1fr 1fr !important;
+    }
+  }
+</style>
+<br>
+<!-- Products Section -->
+<section style="
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 5rem 2rem;
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+" id="">
+  <div style="
+    max-width: 1400px;
+    margin: 0 auto;
+  ">
+    <!-- Section Header -->
+    <div style="text-align: center; margin-bottom: 4rem;">
+      <h2 style="
+        font-size: 2.8rem;
+        font-weight: 700;
+        color: #212529;
+        margin-bottom: 1rem;
+        background: linear-gradient(90deg, #C2265D 0%, #962a77 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      ">Book Your Journey</h2>
+      <div style="
+        width: 100px;
+        height: 4px;
+        background: linear-gradient(90deg, #C2265D, #962a77);
+        margin: 0 auto 1.5rem;
+        border-radius: 2px;
+      "></div>
+      <p style="
+        font-size: 1.1rem;
+        color: #6c757d;
+        max-width: 700px;
+        margin: 0 auto;
+        line-height: 1.7;
+      ">Choose your perfect Journey Back to Eden experience. All bookings are processed through our secure Traverze Culture checkout.</p>
+    </div>
+
+    <!-- Products Grid -->
+    <div style="
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+      gap: 2rem;
+      margin-bottom: 3rem;
+    " class="products-grid">
+      
+      <!-- Product Card 1 -->
+      <div style="
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+        transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        height:620px;
+      " class="product-card" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 25px 60px rgba(194, 38, 93, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 15px 40px rgba(0,0,0,0.08)'">
+        
+        <!-- Product Image -->
+        <div style="
+          height: 280px;
+          background: linear-gradient(45deg, rgba(194, 38, 93, 0.1), rgba(0,0,0,0.3)), 
+                      url('https://tverze.com/wp-content/uploads/2023/12/Prideinn-Paradise-Mombasa-Shanzu-Beach-30-1-1024x575.webp') center/cover;
+          position: relative;
+          overflow: hidden;
+        ">
+          <!-- Badge -->
+          <div style="
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #C2265D;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+          ">12 DAYS</div>
+          
+          <!-- Overlay -->
+          <div style="
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(transparent, rgba(0,0,0,0.4));
+          "></div>
+        </div>
+        
+        <!-- Product Content -->
+        <div style="
+          padding: 2rem;
+          flex: 1;
+          display: flex;
+          flex-direction: column;
+        ">
+          <!-- Tags -->
+          <div style="
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+          ">
+            <span style="
+              background: rgba(194, 38, 93, 0.1);
+              color: #C2265D;
+              padding: 4px 12px;
+              border-radius: 12px;
+              font-size: 0.75rem;
+              font-weight: 500;
+            ">12 Day Tour</span>
+            <span style="
+              background: rgba(194, 38, 93, 0.1);
+              color: #C2265D;
+              padding: 4px 12px;
+              border-radius: 12px;
+              font-size: 0.75rem;
+              font-weight: 500;
+            ">Single Occupancy</span>
+          </div>
+          
+          <!-- Title -->
+          <h3 style="
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #212529;
+            line-height: 1.4;
+            margin-bottom: 1rem;
+            flex: 1;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+          ">A 12-Day Journey Back to Eden (December 28 – January 8) Single Occupancy</h3>
+          
+          <!-- Features -->
+          <div style="
+            margin-bottom: 1.5rem;
+          ">
+            <div style="
+              display: flex;
+              align-items: center;
+              margin-bottom: 0.5rem;
+            ">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#28a745" style="margin-right: 0.5rem;">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+              <span style="font-size: 0.9rem; color: #6c757d;">Luxury Accommodation</span>
+            </div>
+            <div style="
+              display: flex;
+              align-items: center;
+              margin-bottom: 0.5rem;
+            ">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#28a745" style="margin-right: 0.5rem;">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+              <span style="font-size: 0.9rem; color: #6c757d;">Cultural Immersion</span>
+            </div>
+            <div style="
+              display: flex;
+              align-items: center;
+            ">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#28a745" style="margin-right: 0.5rem;">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+              <span style="font-size: 0.9rem; color: #6c757d;">Business Networking</span>
+            </div>
+          </div>
+          
+          <!-- Price -->
+          <div style="
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 1.5rem;
+          ">
+            <div>
+              <span style="
+                font-size: 2.2rem;
+                font-weight: 700;
+                color: #C2265D;
+              ">$5,915</span>
+              <span style="
+                font-size: 1rem;
+                color: #6c757d;
+                margin-left: 0.5rem;
+              ">/person</span>
+            </div>
+          </div>
+          
+          <!-- Button -->
+          <button style="
+            width: 100%;
+            background: linear-gradient(135deg, #C2265D 0%, #962a77 100%);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            position: relative;
+            overflow: hidden;
+          " onclick="window.open('https://tverze.com/product/a-12-day-journey-back-to-eden-from-december-28-january-8-single-occupancy/', '_blank')"
+          onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 25px rgba(194, 38, 93, 0.3)'"
+          onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+            Book Now
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Card 2 -->
+      <div style="
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+        transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        height: 620px;
+      " class="product-card" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 25px 60px rgba(194, 38, 93, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 15px 40px rgba(0,0,0,0.08)'">
+        
+        <!-- Product Image -->
+        <div style="
+          height: 280px;
+          background: linear-gradient(45deg, rgba(194, 38, 93, 0.1), rgba(0,0,0,0.3)), 
+                      url('https://tverze.com/wp-content/uploads/2023/12/pool-view.jpg') center/cover;
+          position: relative;
+          overflow: hidden;
+        ">
+          <!-- Badge -->
+          <div style="
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #28a745;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+          ">POPULAR</div>
+          
+          <!-- Overlay -->
+          <div style="
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(transparent, rgba(0,0,0,0.4));
+          "></div>
+        </div>
+        
+        <!-- Product Content -->
+        <div style="
+          padding: 2rem;
+          flex: 1;
+          display: flex;
+          flex-direction: column;
+        ">
+          <!-- Tags -->
+          <div style="
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+          ">
+            <span style="
+              background: rgba(194, 38, 93, 0.1);
+              color: #C2265D;
+              padding: 4px 12px;
+              border-radius: 12px;
+              font-size: 0.75rem;
+              font-weight: 500;
+            ">12 Day Tour</span>
+            <span style="
+              background: rgba(194, 38, 93, 0.1);
+              color: #C2265D;
+              padding: 4px 12px;
+              border-radius: 12px;
+              font-size: 0.75rem;
+              font-weight: 500;
+            ">Double Occupancy</span>
+          </div>
+          
+          <!-- Title -->
+          <h3 style="
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #212529;
+            line-height: 1.4;
+            margin-bottom: 1rem;
+            flex: 1;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+          ">A 12-Day Journey Back to Eden (December 28 – January 8) Double Occupancy</h3>
+          
+          <!-- Features -->
+          <div style="
+            margin-bottom: 1.5rem;
+          ">
+            <div style="
+              display: flex;
+              align-items: center;
+              margin-bottom: 0.5rem;
+            ">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#28a745" style="margin-right: 0.5rem;">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+              <span style="font-size: 0.9rem; color: #6c757d;">Shared Accommodation</span>
+            </div>
+            <div style="
+              display: flex;
+              align-items: center;
+              margin-bottom: 0.5rem;
+            ">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#28a745" style="margin-right: 0.5rem;">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+              <span style="font-size: 0.9rem; color: #6c757d;">2 City Tours</span>
+            </div>
+            <div style="
+              display: flex;
+              align-items: center;
+            ">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#28a745" style="margin-right: 0.5rem;">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+              <span style="font-size: 0.9rem; color: #6c757d;">Investment Opportunities</span>
+            </div>
+          </div>
+          
+          <!-- Price -->
+          <div style="
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 1.5rem;
+          ">
+            <div>
+              <span style="
+                font-size: 2.2rem;
+                font-weight: 700;
+                color: #C2265D;
+              ">$5,194</span>
+              <span style="
+                font-size: 1rem;
+                color: #6c757d;
+                margin-left: 0.5rem;
+              ">/person</span>
+            </div>
+          </div>
+          
+          <!-- Button -->
+          <button style="
+            width: 100%;
+            background: linear-gradient(135deg, #C2265D 0%, #962a77 100%);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            position: relative;
+            overflow: hidden;
+          " onclick="window.open('https://tverze.com/product/a-12-day-journey-back-to-eden-from-december-28-january-8-double-occupancy/', '_blank')"
+          onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 25px rgba(194, 38, 93, 0.3)'"
+          onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+            Book Now
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Card 3 -->
+      <div style="
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+        transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        height: 620px;
+      " class="product-card" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 25px 60px rgba(194, 38, 93, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 15px 40px rgba(0,0,0,0.08)'">
+        
+        <!-- Product Image -->
+        <div style="
+          height: 290px;
+          background: linear-gradient(45deg, rgba(194, 38, 93, 0.1), rgba(0,0,0,0.3)), 
+                      url('https://tverze.com/wp-content/uploads/2024/01/c2ab8362-a932-45e6-a7f7-17c3594b84e8.jpg') center/cover;
+          position: relative;
+          overflow: hidden;
+        ">
+          <!-- Badge -->
+          <div style="
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #ffc107;
+            color: #212529;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+          ">LOCAL</div>
+          
+          <!-- Overlay -->
+          <div style="
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(transparent, rgba(0,0,0,0.4));
+          "></div>
+        </div>
+        
+        <!-- Product Content -->
+        <div style="
+          padding: 2rem;
+          flex: 1;
+          display: flex;
+          flex-direction: column;
+        ">
+          <!-- Tags -->
+          <div style="
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+          ">
+            <span style="
+              background: rgba(194, 38, 93, 0.1);
+              color: #C2265D;
+              padding: 4px 12px;
+              border-radius: 12px;
+              font-size: 0.75rem;
+              font-weight: 500;
+            ">3 Day Event</span>
+            <span style="
+              background: rgba(194, 38, 93, 0.1);
+              color: #C2265D;
+              padding: 4px 12px;
+              border-radius: 12px;
+              font-size: 0.75rem;
+              font-weight: 500;
+            ">Locals Only</span>
+          </div>
+          
+          <!-- Title -->
+          <h3 style="
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #212529;
+            line-height: 1.4;
+            margin-bottom: 1rem;
+            flex: 1;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+          ">3-Day Event For Local Kenyans Journey Back to Eden Festival/Summit</h3>
+          
+          <!-- Features -->
+          <div style="
+            margin-bottom: 1.5rem;
+          ">
+            <div style="
+              display: flex;
+              align-items: center;
+              margin-bottom: 0.5rem;
+            ">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#28a745" style="margin-right: 0.5rem;">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+              <span style="font-size: 0.9rem; color: #6c757d;">Conference Access</span>
+            </div>
+            <div style="
+              display: flex;
+              align-items: center;
+              margin-bottom: 0.5rem;
+            ">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#28a745" style="margin-right: 0.5rem;">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+              <span style="font-size: 0.9rem; color: #6c757d;">Cultural Events</span>
+            </div>
+            <div style="
+              display: flex;
+              align-items: center;
+            ">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#28a745" style="margin-right: 0.5rem;">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+              <span style="font-size: 0.9rem; color: #6c757d;">Networking</span>
+            </div>
+          </div>
+          
+          <!-- Price -->
+          <div style="
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 1.5rem;
+          ">
+            <div>
+              <span style="
+                font-size: 2.2rem;
+                font-weight: 700;
+                color: #C2265D;
+              ">$60</span>
+              <span style="
+                font-size: 1rem;
+                color: #6c757d;
+                margin-left: 0.5rem;
+              ">/person</span>
+            </div>
+          </div>
+          
+          <!-- Button -->
+          <button style="
+            width: 100%;
+            background: linear-gradient(135deg, #C2265D 0%, #962a77 100%);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            position: relative;
+            overflow: hidden;
+          " onclick="window.open('https://tverze.com/product/2-day-event-for-local-kenyans-journey-back-to-eden-summit/', '_blank')"
+          onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 25px rgba(194, 38, 93, 0.3)'"
+          onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+            Book Now
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Card 4 -->
+      <div style="
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+        transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        height: 620px;
+      " class="product-card" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 25px 60px rgba(194, 38, 93, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 15px 40px rgba(0,0,0,0.08)'">
+        
+        <!-- Product Image -->
+        <div style="
+          height: 290px;
+          background: linear-gradient(45deg, rgba(194, 38, 93, 0.1), rgba(0,0,0,0.3)), 
+                      url('https://tverze.com/wp-content/uploads/2023/12/224831931_20221124214205.jpg') center/cover;
+          position: relative;
+          overflow: hidden;
+        ">
+          <!-- Badge -->
+          <div style="
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #6f42c1;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+          ">7 DAYS</div>
+          
+          <!-- Overlay -->
+          <div style="
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(transparent, rgba(0,0,0,0.4));
+          "></div>
+        </div>
+        
+        <!-- Product Content -->
+        <div style="
+          padding: 2rem;
+          flex: 1;
+          display: flex;
+          flex-direction: column;
+        ">
+          <!-- Tags -->
+          <div style="
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+          ">
+            <span style="
+              background: rgba(194, 38, 93, 0.1);
+              color: #C2265D;
+              padding: 4px 12px;
+              border-radius: 12px;
+              font-size: 0.75rem;
+              font-weight: 500;
+            ">7 Day Tour</span>
+            <span style="
+              background: rgba(194, 38, 93, 0.1);
+              color: #C2265D;
+              padding: 4px 12px;
+              border-radius: 12px;
+              font-size: 0.75rem;
+              font-weight: 500;
+            ">Double Occupancy</span>
+          </div>
+          
+          <!-- Title -->
+          <h3 style="
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #212529;
+            line-height: 1.4;
+            margin-bottom: 1rem;
+            flex: 1;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+          ">7-Day Journey Back to Eden (December 28 – January 4) Double Occupancy</h3>
+          
+          <!-- Features -->
+          <div style="
+            margin-bottom: 1.5rem;
+          ">
+            <div style="
+              display: flex;
+              align-items: center;
+              margin-bottom: 0.5rem;
+            ">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#28a745" style="margin-right: 0.5rem;">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+              <span style="font-size: 0.9rem; color: #6c757d;">Shared Accommodation</span>
+            </div>
+            <div style="
+              display: flex;
+              align-items: center;
+              margin-bottom: 0.5rem;
+            ">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#28a745" style="margin-right: 0.5rem;">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+              <span style="font-size: 0.9rem; color: #6c757d;">Essential Experience</span>
+            </div>
+            <div style="
+              display: flex;
+              align-items: center;
+            ">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#28a745" style="margin-right: 0.5rem;">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+              <span style="font-size: 0.9rem; color: #6c757d;">Wildlife Safari</span>
+            </div>
+          </div>
+          
+          <!-- Price -->
+          <div style="
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 1.5rem;
+          ">
+            <div>
+              <span style="
+                font-size: 2.2rem;
+                font-weight: 700;
+                color: #C2265D;
+              ">$4,685</span>
+              <span style="
+                font-size: 1rem;
+                color: #6c757d;
+                margin-left: 0.5rem;
+              ">/person</span>
+            </div>
+          </div>
+          
+          <!-- Button -->
+          <button style="
+            width: 100%;
+            background: linear-gradient(135deg, #C2265D 0%, #962a77 100%);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            position: relative;
+            overflow: hidden;
+          " onclick="window.open('https://tverze.com/product/7-day-december-27-2025-january-2-2026/', '_blank')"
+onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 25px rgba(194, 38, 93, 0.3)'"
+onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+Book Now
+</button>
+</div>
+</div>
+  <!-- Product Card 5 -->
+  <div style="
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 620px;
+  " class="product-card" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 25px 60px rgba(194, 38, 93, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 15px 40px rgba(0,0,0,0.08)'">
+    
+    <!-- Product Image -->
+    <div style="
+      height: 290px;
+      background: linear-gradient(45deg, rgba(194, 38, 93, 0.1), rgba(0,0,0,0.3)), 
+                  url('https://tverze.com/wp-content/uploads/2023/12/Prideinn-Paradise-Mombasa-Shanzu-Beach-30-1.webp') center/cover;
+      position: relative;
+      overflow: hidden;
+    ">
+      <!-- Badge -->
+      <div style="
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        background: #C2265D;
+        color: white;
+        padding: 8px 16px;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+      ">12 DAYS</div>
+      
+      <!-- Overlay -->
+      <div style="
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 60px;
+        background: linear-gradient(transparent, rgba(0,0,0,0.4));
+      "></div>
+    </div>
+    
+    <!-- Product Content -->
+    <div style="
+      padding: 2rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    ">
+      <!-- Tags -->
+      <div style="
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 1rem;
+      ">
+        <span style="
+          background: rgba(194, 38, 93, 0.1);
+          color: #C2265D;
+          padding: 4px 12px;
+          border-radius: 12px;
+          font-size: 0.75rem;
+          font-weight: 500;
+        ">12 Day Tour</span>
+        <span style="
+          background: rgba(194, 38, 93, 0.1);
+          color: #C2265D;
+          padding: 4px 12px;
+          border-radius: 12px;
+          font-size: 0.75rem;
+          font-weight: 500;
+        ">Single Occupancy</span>
+      </div>
+      
+      <!-- Title -->
+      <h3 style="
+        font-size: 1.3rem;
+        font-weight: 600;
+        color: #212529;
+        line-height: 1.4;
+        margin-bottom: 1rem;
+        flex: 1;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      ">A 12-Day Journey Back to Eden (December 28 – January 8) Single Occupancy</h3>
+      
+      <!-- Features -->
+      <div style="
+        margin-bottom: 1.5rem;
+      ">
+        <div style="
+          display: flex;
+          align-items: center;
+          margin-bottom: 0.5rem;
+        ">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#28a745" style="margin-right: 0.5rem;">
+            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+          </svg>
+          <span style="font-size: 0.9rem; color: #6c757d;">Best Safari Experience</span>
+        </div>
+        <div style="
+          display: flex;
+          align-items: center;
+          margin-bottom: 0.5rem;
+        ">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#28a745" style="margin-right: 0.5rem;">
+            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+          </svg>
+          <span style="font-size: 0.9rem; color: #6c757d;">Luxury Accommodation</span>
+        </div>
+        <div style="
+          display: flex;
+          align-items: center;
+        ">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#28a745" style="margin-right: 0.5rem;">
+            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+          </svg>
+          <span style="font-size: 0.9rem; color: #6c757d;">Premium Experience</span>
+        </div>
+      </div>
+      
+      <!-- Price -->
+      <div style="
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 1.5rem;
+      ">
+        <div>
+          <span style="
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #C2265D;
+          ">$5,915</span>
+          <span style="
+            font-size: 1rem;
+            color: #6c757d;
+            margin-left: 0.5rem;
+          ">/person</span>
+        </div>
+      </div>
+      
+      <!-- Button -->
+      <button style="
+        width: 100%;
+        background: linear-gradient(135deg, #C2265D 0%, #962a77 100%);
+        color: white;
+        border: none;
+        padding: 1rem 2rem;
+        border-radius: 12px;
+        font-weight: 600;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        position: relative;
+        overflow: hidden;
+      " onclick="window.open('https://tverze.com/product/a-12-day-journey-back-to-eden-single-occupancy/', '_blank')"
+      onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 25px rgba(194, 38, 93, 0.3)'"
+      onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+        Book Now
+      </button>
+    </div>
+  </div>
+
+  <!-- Product Card 6 -->
+  <div style="
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 620px;
+  " class="product-card" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 25px 60px rgba(194, 38, 93, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 15px 40px rgba(0,0,0,0.08)'">
+    
+    <!-- Product Image -->
+    <div style="
+      height: 290px;
+      background: linear-gradient(45deg, rgba(194, 38, 93, 0.1), rgba(0,0,0,0.3)), 
+                  url('https://tverze.com/wp-content/uploads/2025/02/Aerial-Views-Elewana-Loisaba-Tented-Camp-travel-to-kenya-1-1.jpg') center/cover;
+      position: relative;
+      overflow: hidden;
+    ">
+      <!-- Badge -->
+      <div style="
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        background: #6f42c1;
+        color: white;
+        padding: 8px 16px;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+      ">7 DAYS</div>
+      
+      <!-- Overlay -->
+      <div style="
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 60px;
+        background: linear-gradient(transparent, rgba(0,0,0,0.4));
+      "></div>
+    </div>
+    
+    <!-- Product Content -->
+    <div style="
+      padding: 2rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    ">
+      <!-- Tags -->
+      <div style="
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 1rem;
+      ">
+        <span style="
+          background: rgba(194, 38, 93, 0.1);
+          color: #C2265D;
+          padding: 4px 12px;
+          border-radius: 12px;
+          font-size: 0.75rem;
+          font-weight: 500;
+        ">7 Day Tour</span>
+        <span style="
+          background: rgba(194, 38, 93, 0.1);
+          color: #C2265D;
+          padding: 4px 12px;
+          border-radius: 12px;
+          font-size: 0.75rem;
+          font-weight: 500;
+        ">Single Occupancy</span>
+      </div>
+      
+      <!-- Title -->
+      <h3 style="
+        font-size: 1.3rem;
+        font-weight: 600;
+        color: #212529;
+        line-height: 1.4;
+        margin-bottom: 1rem;
+        flex: 1;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      ">7-Day Journey Back to Eden (December 29 – January 3) Single Occupancy</h3>
+      
+      <!-- Features -->
+      <div style="
+        margin-bottom: 1.5rem;
+      ">
+        <div style="
+          display: flex;
+          align-items: center;
+          margin-bottom: 0.5rem;
+        ">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#28a745" style="margin-right: 0.5rem;">
+            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+          </svg>
+          <span style="font-size: 0.9rem; color: #6c757d;">Luxury Accommodation</span>
+        </div>
+        <div style="
+          display: flex;
+          align-items: center;
+          margin-bottom: 0.5rem;
+        ">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#28a745" style="margin-right: 0.5rem;">
+            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+          </svg>
+          <span style="font-size: 0.9rem; color: #6c757d;">Essential Experience</span>
+        </div>
+        <div style="
+          display: flex;
+          align-items: center;
+        ">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#28a745" style="margin-right: 0.5rem;">
+            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+          </svg>
+          <span style="font-size: 0.9rem; color: #6c757d;">Private Room</span>
+        </div>
+      </div>
+      
+      <!-- Price -->
+      <div style="
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 1.5rem;
+      ">
+        <div>
+          <span style="
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #C2265D;
+          ">$5,251</span>
+          <span style="
+            font-size: 1rem;
+            color: #6c757d;
+            margin-left: 0.5rem;
+          ">/person</span>
+        </div>
+      </div>
+      
+      <!-- Button -->
+      <button style="
+        width: 100%;
+        background: linear-gradient(135deg, #C2265D 0%, #962a77 100%);
+        color: white;
+        border: none;
+        padding: 1rem 2rem;
+        border-radius: 12px;
+        font-weight: 600;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        position: relative;
+        overflow: hidden;
+      " onclick="window.open('https://tverze.com/product/7-day-tour-from-dec-29-2025-jan-3-2026/', '_blank')"
+      onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 25px rgba(194, 38, 93, 0.3)'"
+      onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">
+        Book Now
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Bottom CTA -->
+<div style="
+  text-align: center;
+  padding: 3rem 2rem;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+  margin-top: 2rem;
+">
+  <h3 style="
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #212529;
+    margin-bottom: 1rem;
+  ">Need Help Choosing?</h3>
+  <p style="
+    font-size: 1.1rem;
+    color: #6c757d;
+    margin-bottom: 2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  ">Our travel experts are ready to help you select the perfect Journey Back to Eden experience for your needs and budget.</p>
+  <div style="
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+  ">
+    <button style="
+      background: transparent;
+      color: #C2265D;
+      border: 2px solid #C2265D;
+      padding: 1rem 2rem;
+      border-radius: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    " onmouseover="this.style.background='#C2265D'; this.style.color='white'"
+    onmouseout="this.style.background='transparent'; this.style.color='#C2265D'">
+      Contact Us
+    </button>
+    <button style="
+      background: linear-gradient(135deg, #C2265D 0%, #962a77 100%);
+      color: white;
+      border: none;
+      padding: 1rem 2rem;
+      border-radius: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    " onmouseover="this.style.transform='translateY(-2px)'"
+    onmouseout="this.style.transform='translateY(0)'">
+      View All Tours
+    </button>
+  </div>
+</div>
+  </div>
+</section>
+<!-- Back to Top Button -->
+<button id="backToTop" class="back-to-top" aria-label="Back to top">
+   <i class="fas fa-chevron-up"></i>
+</button>
+<style>
+/* Back to Top Button */
+.back-to-top {
+   position: fixed;
+   bottom: 30px;
+   right: 30px;
+   width: 50px;
+   height: 50px;
+   background: linear-gradient(135deg, #C2265D 0%, #962a77 100%);
+   color: #fff;
+   border: none;
+   border-radius: 50%;
+   cursor: pointer;
+   font-size: 18px;
+   box-shadow: 0 4px 15px rgba(194, 38, 93, 0.3);
+   transition: all 0.3s ease;
+   opacity: 0;
+   visibility: hidden;
+   transform: translateY(20px);
+   z-index: 1000;
+}
+
+.back-to-top.show {
+   opacity: 1;
+   visibility: visible;
+   transform: translateY(0);
+}
+
+.back-to-top:hover {
+   background: linear-gradient(135deg, #962a77 0%, #7b2d85 100%);
+   transform: translateY(-5px);
+   box-shadow: 0 6px 20px rgba(194, 38, 93, 0.4);
+}
+
+@media (max-width: 768px) {
+   .back-to-top {
+       bottom: 20px;
+       right: 20px;
+       width: 45px;
+       height: 45px;
+       font-size: 16px;
+   }
+}
+  /* Responsive Styles */
+  @media (max-width: 1200px) {
+    .products-grid {
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)) !important;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .products-grid {
+      grid-template-columns: 1fr !important;
+      gap: 1.5rem !important;
+    }
+    
+    .product-card {
+      height: auto !important;
+      min-height: 500px !important;
+    }
+    
+    section[style*="padding: 5rem 2rem"] {
+      padding: 3rem 1rem !important;
+    }
+    
+    div[style*="padding: 2rem"] {
+      padding: 1.5rem !important;
+    }
+    
+    h2[style*="font-size: 2.8rem"] {
+      font-size: 2.2rem !important;
+    }
+    
+    h3[style*="font-size: 1.8rem"] {
+      font-size: 1.5rem !important;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .products-grid {
+      grid-template-columns: 1fr !important;
+    }
+    
+    div[style*="height: 220px"] {
+      height: 180px !important;
+    }
+    
+    span[style*="font-size: 2.2rem"] {
+      font-size: 1.8rem !important;
+    }
+    
+    div[style*="padding: 3rem 2rem"] {
+      padding: 2rem 1rem !important;
+    }
+  }
+  
+</style>
+
+
+<!-- Gallery Section -->
+<!-- Gallery Section -->
+<div style="background: #f5f5f5; padding: clamp(40px, 8vw, 80px) 5%;" id="gallery">
+  <div style="max-width: 1200px; margin: 0 auto;">
+    <h2 style="text-align: center; font-size: clamp(1.8rem, 4vw, 2.5rem); margin-bottom: clamp(30px, 5vw, 50px); color: #222;">Experience Gallery</h2>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: clamp(15px, 3vw, 20px);">
+      <div style="aspect-ratio: 4/3; background: url('https://journeytobacktoeden.africa/wp-content/uploads/2025/08/Journey-Back-To-Eden-summit.jpg') center/cover; border-radius: 8px; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"></div>
+      <div style="aspect-ratio: 4/3; background: url('https://journeytobacktoeden.africa/wp-content/uploads/2025/08/Kenya-Journey-Back-to-Eden.jpg') center/cover; border-radius: 8px; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"></div>
+      <div style="aspect-ratio: 4/3; background: url('https://journeytobacktoeden.africa/wp-content/uploads/2025/08/Diapora-Event-in-Kenya-by-Traverze-Culture.jpg') center/cover; border-radius: 8px; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"></div>
+      <div style="aspect-ratio: 4/3; background: url('https://journeytobacktoeden.africa/wp-content/uploads/2025/08/Diaspora-Event-in-Kenya-.jpg') center/cover; border-radius: 8px; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"></div>
+      <div style="aspect-ratio: 4/3; background: url('https://journeytobacktoeden.africa/wp-content/uploads/2025/08/Kenya-Event-Journey-Back-to-Eden.jpg') center/cover; border-radius: 8px; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"></div>
+      <div style="aspect-ratio: 4/3; background: url('https://journeytobacktoeden.africa/wp-content/uploads/2025/08/Conference-in-Kenya-Journey-Back-to-Eden.jpg') center/cover; border-radius: 8px; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"></div>
+      <div style="aspect-ratio: 4/3; background: url('https://journeytobacktoeden.africa/wp-content/uploads/2025/08/Journey-Back-To-Eden-Conference-in-Kenya.jpg') center/cover; border-radius: 8px; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"></div>
+      <div style="aspect-ratio: 4/3; background: url('https://journeytobacktoeden.africa/wp-content/uploads/2025/08/Journey-Back-to-Eden-team.jpg') center/cover; border-radius: 8px; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"></div>
+      <div style="aspect-ratio: 4/3; background: url('https://journeytobacktoeden.africa/wp-content/uploads/2025/08/Traverze-Conference.jpg') center/cover; border-radius: 8px; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"></div>
+      <div style="aspect-ratio: 4/3; background: url('https://journeytobacktoeden.africa/wp-content/uploads/2025/08/Traverze-JBE-Team.jpg') center/cover; border-radius: 8px; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"></div>
+      <div style="aspect-ratio: 4/3; background: url('https://journeytobacktoeden.africa/wp-content/uploads/2025/08/Journey-Back-To-Eden-Speaker.jpg') center/cover; border-radius: 8px; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"></div>
+      <div style="aspect-ratio: 4/3; background: url('https://journeytobacktoeden.africa/wp-content/uploads/2025/08/JBE-Speaker.jpg') center/cover; border-radius: 8px; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"></div>
+      <div style="aspect-ratio: 4/3; background: url('https://journeytobacktoeden.africa/wp-content/uploads/2025/08/Journey-Back-to-Eden-Event.jpg') center/cover; border-radius: 8px; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"></div>
+      <div style="aspect-ratio: 4/3; background: url('https://journeytobacktoeden.africa/wp-content/uploads/2025/08/Journey-Back-To-Eden-summit-speakers.jpg') center/cover; border-radius: 8px; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'"></div>
+    </div>
+  </div>
+</div>
+<!-- Final CTA Section -->
+<div style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://tverze.com/wp-content/uploads/2025/01/View-of-Nairobi-City-from-Uhuru-park.jpg'); background-size: cover; background-position: center; padding: clamp(60px, 10vw, 100px) 5%; text-align: center; color: white;">
+  <h2 style="font-size: clamp(1.8rem, 4vw, 2.5rem); margin-bottom: 20px; color: #C2265D;">Ready for Your Journey Back to Eden?</h2>
+  <p style="font-size: clamp(1rem, 2vw, 1.2rem); max-width: 700px; margin: 0 auto 30px;">Limited spaces available for this exclusive experience. Reserve your spot today and embark on the African adventure of a lifetime.</p>
+  <a href="#jbe" style="background: #C2265D; color: #fff; padding: clamp(12px, 2vw, 15px) clamp(25px, 4vw, 40px); border-radius: 50px; font-weight: 700; text-decoration: none; font-size: clamp(0.9rem, 2vw, 1.1rem); display: inline-block;">Book Now</a>
+</div>
+<!-- Partners Section -->
+<div style="background: white; padding: clamp(50px, 8vw, 80px) 5%;">
+  <div style="max-width: 1400px; margin: 0 auto; text-align: center;">
+    <h2 style="font-size: clamp(1.8rem, 4vw, 2.5rem); color: #222; margin-bottom: 15px; position: relative;">
+      <span style="display: inline-block; position: relative;">
+        Our Valued Partners
+        <span style="position: absolute; bottom: -10px; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, #C2265D, #f7c35f);"></span>
+      </span>
+    </h2>
+    <p style="font-size: clamp(1rem, 2vw, 1.1rem); color: #777; max-width: 700px; margin: 0 auto 40px; line-height: 1.7;">
+      Journey Back to Eden is proud to collaborate with these outstanding organizations
+    </p>
+
+    <!-- Partners Container with Horizontal Scroll -->
+    <div style="
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none; /* Hide scrollbar Firefox */
+      padding-bottom: 20px;
+      margin: 0 -5%;
+      padding: 0 5%;
+    ">
+      <div style="
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 40px;
+        padding: 20px 0;
+        margin: 0 auto;
+      ">
+        <!-- Partner 1 -->
+        <div style="flex: 0 0 auto; scroll-snap-align: start;">
+          <img src="https://tverze.com/wp-content/uploads/2025/04/Pan-African-Lifestyle-logo.webp" alt="Pan African Lifestyle" style="width: 200px; height: 100px; object-fit: contain; transition: all 0.3s ease;" class="partner-logo">
+        </div>
+        
+        <!-- Partner 2 -->
+        <div style="flex: 0 0 auto; scroll-snap-align: start;">
+          <img src="https://tverze.com/wp-content/uploads/2025/04/Holiday_Inn_Logo.svg.png" alt="Holiday Inn" style="width: 200px; height: 100px; object-fit: contain; transition: all 0.3s ease;" class="partner-logo">
+        </div>
+        
+        <!-- Partner 3 -->
+        <div style="flex: 0 0 auto; scroll-snap-align: start;">
+          <img src="https://tverze.com/wp-content/uploads/2025/04/Two-Rivers.jpg" alt="Two Rivers" style="width: 200px; height: 100px; object-fit: contain; transition: all 0.3s ease;" class="partner-logo">
+        </div>
+        
+        <!-- Partner 4 -->
+        <div style="flex: 0 0 auto; scroll-snap-align: start;">
+          <img src="https://tverze.com/wp-content/uploads/2025/04/The-Plo-Foundation.jpg" alt="The Plo Foundation" style="width: 200px; height: 100px; object-fit: contain; transition: all 0.3s ease;" class="partner-logo">
+        </div>
+        
+        <!-- Partner 5 -->
+        <div style="flex: 0 0 auto; scroll-snap-align: start;">
+          <img src="https://tverze.com/wp-content/uploads/2025/04/Ubuntu-Kreative-Village.-logojpg.jpg" alt="Ubuntu Kreative Village" style="width: 200px; height: 100px; object-fit: contain; transition: all 0.3s ease;" class="partner-logo">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .partners-container::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Partner Logo Hover Effect */
+  .partner-logo:hover {
+    transform: scale(1.1);
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .partners-container {
+      margin: 0 -20px;
+      padding: 0 20px;
+    }
+    
+    .partner-logo {
+      width: 160px !important;
+      height: 80px !important;
+    }
+  }
+  /* Products Section Styles */
+.products-section {
+    background: white;
+    padding: clamp(50px, 8vw, 80px) 5%;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.product-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.product-image {
+    width: 100%;
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-tags {
+    font-size: 0.8rem;
+    color: #C2265D;
+    font-weight: 500;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.product-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #333;
+    line-height: 1.4;
+    min-height: 60px;
+}
+
+.product-price {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #C2265D;
+    margin-bottom: 10px;
+}
+
+.product-extra {
+    font-size: 0.9rem;
+    color: #666;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.add-to-cart-btn {
+    width: 100%;
+    background: #C2265D;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.add-to-cart-btn:hover {
+    background: #962a77;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(194, 38, 93, 0.3);
+}
+
+/* Section Title Styles */
+.section-title {
+    text-align: center;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin-bottom: 40px;
+    color: #C2265D;
+    position: relative;
+    font-family: 'Playfair Display', serif;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, #C2265D, #f7c35f);
+}
+
+/* Responsive Design for Products */
+@media (max-width: 768px) {
+    .products-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+    }
+    
+    .product-image {
+        height: 180px;
+    }
+    
+    .product-title {
+        font-size: 1rem;
+        min-height: 50px;
+    }
+    
+    .product-price {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .product-info {
+        padding: 15px;
+    }
+    
+    .product-title {
+        font-size: 0.95rem;
+    }
+    
+    .product-tags {
+        font-size: 0.75rem;
+    }
+}
+
+</style>
+
+
+<!-- News & Articles Section -->
+<div style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: clamp(60px, 8vw, 100px) 5%;" id="news">
+  <div style="max-width: 1400px; margin: 0 auto;">
+    <!-- Section Header -->
+    <div style="text-align: center; margin-bottom: 60px;">
+      <h2 style="font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 20px; color: #212529; font-weight: 700; position: relative;">
+        <span style="display: inline-block; position: relative;">
+          News & Articles
+          <span style="position: absolute; bottom: -15px; left: 50%; transform: translateX(-50%); width: 80px; height: 4px; background: linear-gradient(90deg, #C2265D, #f7c35f); border-radius: 2px;"></span>
+        </span>
+      </h2>
+      <p style="font-size: clamp(1rem, 2vw, 1.2rem); color: #6c757d; max-width: 700px; margin: 0 auto; line-height: 1.7;">
+        Discover Kea's transformative journey and the stories behind Journey Back to Eden
+      </p>
+    </div>
+    
+    <!-- Articles Grid -->
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 2rem;">
+      
+      <!-- Article 1 -->
+      <article style="
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+        transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        height: 500px;
+      " onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 25px 60px rgba(194, 38, 93, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 15px 40px rgba(0,0,0,0.08)'">
+        
+        <!-- Featured Badge -->
+        <div style="
+          position: absolute;
+          top: 20px;
+          left: 20px;
+          background: linear-gradient(135deg, #C2265D, #962a77);
+          color: white;
+          padding: 8px 16px;
+          border-radius: 20px;
+          font-size: 0.8rem;
+          font-weight: 600;
+          letter-spacing: 0.5px;
+          z-index: 10;
+          text-transform: uppercase;
+        ">Featured</div>
+        
+        <!-- Article Image -->
+        <div style="
+          height: 280px;
+          background: linear-gradient(45deg, rgba(194, 38, 93, 0.1), rgba(0,0,0,0.3)), 
+                      url('https://journeytobacktoeden.africa/wp-content/uploads/2025/08/Journey-Back-To-Eden-Initiative.jpg') center/cover;
+          position: relative;
+        ">
+          <!-- Overlay -->
+          <div style="
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(transparent, rgba(0,0,0,0.4));
+          "></div>
+        </div>
+        
+        <!-- Article Content -->
+        <div style="
+          padding: 2rem;
+          flex: 1;
+          display: flex;
+          flex-direction: column;
+        ">
+          <!-- Date and Category -->
+          <div style="
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+          ">
+            <span style="
+              background: rgba(194, 38, 93, 0.1);
+              color: #C2265D;
+              padding: 4px 12px;
+              border-radius: 12px;
+              font-size: 0.75rem;
+              font-weight: 600;
+            ">HOMECOMING</span>
+            <span style="
+              color: #6c757d;
+              font-size: 0.85rem;
+              font-weight: 500;
+            ">Aug 19, 2025</span>
+          </div>
+          
+          <!-- Title -->
+          <h3 style="
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #212529;
+            line-height: 1.4;
+            margin-bottom: 15px;
+            flex: 1;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+          ">Journey Back to Eden: A Historic Homecoming to Kenya 🇰🇪</h3>
+          
+          <!-- Excerpt -->
+          <p style="
+            color: #6c757d;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+          ">
+            Discover the transformative initiative that's bringing the African diaspora back to their roots. From December 28, 2025, to January 9, 2026, experience a historic gathering that combines cultural reconnection, investment opportunities, and community building in the heart of Kenya.
+          </p>
+          
+          <!-- Read More Button -->
+          <a href="https://journeytobacktoeden.africa/journey-back-to-eden-a-historic-homecoming-to-kenya-%f0%9f%87%b0%f0%9f%87%aa/" 
+             target="_blank"
+             style="
+               color: #C2265D;
+               font-weight: 600;
+               text-decoration: none;
+               font-size: 0.95rem;
+               display: inline-flex;
+               align-items: center;
+               gap: 8px;
+               transition: all 0.3s ease;
+               align-self: flex-start;
+             "
+             onmouseover="this.style.color='#962a77'"
+             onmouseout="this.style.color='#C2265D'">
+            Read Full Article
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
+        </div>
+      </article>
+      
+      <!-- Article 2 -->
+      <article style="
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+        transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        height: 500px;
+      " onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 25px 60px rgba(194, 38, 93, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 15px 40px rgba(0,0,0,0.08)'">
+        
+        <!-- Personal Story Badge -->
+        <div style="
+          position: absolute;
+          top: 20px;
+          left: 20px;
+          background: linear-gradient(135deg, #f7c35f, #e8a413);
+          color: white;
+          padding: 8px 16px;
+          border-radius: 20px;
+          font-size: 0.8rem;
+          font-weight: 600;
+          letter-spacing: 0.5px;
+          z-index: 10;
+          text-transform: uppercase;
+        ">Personal Story</div>
+        
+        <!-- Article Image -->
+        <div style="
+          height: 280px;
+          background: linear-gradient(45deg, rgba(247, 195, 95, 0.1), rgba(0,0,0,0.3)), 
+                      url('https://journeytobacktoeden.africa/wp-content/uploads/2025/08/Journey-Back-to-Eden-What-You-NEED-To-Know.jpg') center/cover;
+          position: relative;
+        ">
+          <!-- Overlay -->
+          <div style="
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(transparent, rgba(0,0,0,0.4));
+          "></div>
+        </div>
+        
+        <!-- Article Content -->
+        <div style="
+          padding: 2rem;
+          flex: 1;
+          display: flex;
+          flex-direction: column;
+        ">
+          <!-- Date and Category -->
+          <div style="
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+          ">
+            <span style="
+              background: rgba(247, 195, 95, 0.2);
+              color: #e8a413;
+              padding: 4px 12px;
+              border-radius: 12px;
+              font-size: 0.75rem;
+              font-weight: 600;
+            ">JOURNEY</span>
+            <span style="
+              color: #6c757d;
+              font-size: 0.85rem;
+              font-weight: 500;
+            ">Aug 15, 2025</span>
+          </div>
+          
+          <!-- Title -->
+          <h3 style="
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #212529;
+            line-height: 1.4;
+            margin-bottom: 15px;
+            flex: 1;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+          ">I Went from Howard University to Kenya: Kea's Transformative Journey</h3>
+          
+          <!-- Excerpt -->
+          <p style="
+            color: #6c757d;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+          ">
+            Follow Kea Wakesho Simmons' remarkable transformation from Howard University student to visionary founder of Traverze Culture. Discover how her personal journey to Kenya sparked a movement that's now bridging continents and changing lives across the African diaspora.
+          </p>
+          
+          <!-- Read More Button -->
+          <a href="https://journeytobacktoeden.africa/i-went-from-howard-university-to-kenya-keas-transformative-journey-with-traverze-culture/" 
+             target="_blank"
+             style="
+               color: #C2265D;
+               font-weight: 600;
+               text-decoration: none;
+               font-size: 0.95rem;
+               display: inline-flex;
+               align-items: center;
+               gap: 8px;
+               transition: all 0.3s ease;
+               align-self: flex-start;
+             "
+             onmouseover="this.style.color='#962a77'"
+             onmouseout="this.style.color='#C2265D'">
+            Read Full Article
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
+        </div>
+      </article>
+      
+      <!-- Article 3 -->
+      <article style="
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+        transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        height: 500px;
+      " onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='0 25px 60px rgba(194, 38, 93, 0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 15px 40px rgba(0,0,0,0.08)'">
+        
+        <!-- Guide Badge -->
+        <div style="
+          position: absolute;
+          top: 20px;
+          left: 20px;
+          background: linear-gradient(135deg, #2a6496, #1e4e73);
+          color: white;
+          padding: 8px 16px;
+          border-radius: 20px;
+          font-size: 0.8rem;
+          font-weight: 600;
+          letter-spacing: 0.5px;
+          z-index: 10;
+          text-transform: uppercase;
+        ">Essential Guide</div>
+        
+        <!-- Article Image -->
+        <div style="
+          height: 280px;
+          background: linear-gradient(45deg, rgba(42, 100, 150, 0.1), rgba(0,0,0,0.3)), 
+                      url('https://journeytobacktoeden.africa/wp-content/uploads/2025/08/What-is-Journey-Back-To-Eden-by-Kea.jpeg') center/cover;
+          position: relative;
+        ">
+          <!-- Overlay -->
+          <div style="
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(transparent, rgba(0,0,0,0.4));
+          "></div>
+        </div>
+        
+        <!-- Article Content -->
+        <div style="
+          padding: 2rem;
+          flex: 1;
+          display: flex;
+          flex-direction: column;
+        ">
+          <!-- Date and Category -->
+          <div style="
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+          ">
+            <span style="
+              background: rgba(42, 100, 150, 0.1);
+              color: #2a6496;
+              padding: 4px 12px;
+              border-radius: 12px;
+              font-size: 0.75rem;
+              font-weight: 600;
+            ">GUIDE</span>
+            <span style="
+              color: #6c757d;
+              font-size: 0.85rem;
+              font-weight: 500;
+            ">Aug 12, 2025</span>
+          </div>
+          
+          <!-- Title -->
+          <h3 style="
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #212529;
+            line-height: 1.4;
+            margin-bottom: 15px;
+            flex: 1;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+          ">Journey Back to Eden: What You NEED To Know</h3>
+          
+          <!-- Excerpt -->
+          <p style="
+            color: #6c757d;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+          ">
+            Your complete guide to the Journey Back to Eden initiative. Learn everything about this historic homecoming for the African diaspora, from investment opportunities to cultural experiences, and how to be part of this transformative movement in Kenya.
+          </p>
+          
+          <!-- Read More Button -->
+          <a href="https://journeytobacktoeden.africa/journey-back-to-eden-what-you-need-to-know-a-historic-homecoming-for-the-african-diaspora/" 
+             target="_blank"
+             style="
+               color: #C2265D;
+               font-weight: 600;
+               text-decoration: none;
+               font-size: 0.95rem;
+               display: inline-flex;
+               align-items: center;
+               gap: 8px;
+               transition: all 0.3s ease;
+               align-self: flex-start;
+             "
+             onmouseover="this.style.color='#962a77'"
+             onmouseout="this.style.color='#C2265D'">
+            Read Full Article
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7"></path>
+              <path d="M7 7h10v10"></path>
+            </svg>
+          </a>
+        </div>
+      </article>
+    </div>
+    
+    
+
+<!-- Responsive Styles -->
+<style>
+  @media (max-width: 768px) {
+    article[style*="height: 500px"] {
+      height: auto !important;
+      min-height: 450px !important;
+    }
+    
+    div[style*="grid-template-columns: repeat(auto-fit, minmax(380px, 1fr))"] {
+      grid-template-columns: 1fr !important;
+    }
+    
+    div[style*="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap"] input {
+      min-width: 200px !important;
+    }
+    
+    h2[style*="font-size: clamp(2rem, 4vw, 2.8rem)"] {
+      font-size: 2rem !important;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    article {
+      margin: 0 -10px !important;
+    }
+    
+    div[style*="padding: 2rem"] {
+      padding: 1.5rem !important;
+    }
+    
+    div[style*="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap"] {
+      flex-direction: column !important;
+      gap: 10px !important;
+    }
+  }
+</style>
